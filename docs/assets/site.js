@@ -32,51 +32,44 @@ $("theme").addEventListener("click", () => {
   }, { threshold: 0.9 }).observe(icon);
 }
 
-// The professions: one at a time, chosen from the list or by the address of the page.
+// The examples: one open at a time. In two columns one is always open; on a phone they start closed.
 {
-  const picker = $("picker"), tabs = [...picker.children], panelOf = (tab) => $(tab.hash.slice(1));
+  const examples = $("examples"), entries = [...examples.querySelectorAll(".entry")];
+  const columns = matchMedia("(min-width: 761px)");
+  const isOpen = (entry) => entry.getAttribute("aria-expanded") === "true";
 
-  function choose(chosen) {
-    for (const tab of tabs) {
-      tab.setAttribute("aria-selected", tab === chosen);
-      tab.tabIndex = tab === chosen ? 0 : -1;
-      panelOf(tab).hidden = tab !== chosen;
+  function open(chosen) {
+    for (const entry of entries) {
+      entry.setAttribute("aria-expanded", entry === chosen);
+      entry.nextElementSibling.hidden = entry !== chosen;
     }
   }
-  const named = () => tabs.find((tab) => tab.hash === location.hash);
+  const settle = () => { if (columns.matches && !entries.some(isOpen)) open(entries[0]); };
 
-  picker.setAttribute("role", "tablist");
-  for (const tab of tabs) {
-    const panel = panelOf(tab);
-    tab.setAttribute("role", "tab");
-    tab.setAttribute("aria-controls", panel.id);
-    panel.setAttribute("role", "tabpanel");
-    panel.setAttribute("aria-label", tab.textContent);
-  }
-  picker.addEventListener("click", (event) => {
-    const tab = event.target.closest("a");
-    if (!tab || event.metaKey || event.ctrlKey || event.shiftKey) return;
+  examples.classList.add("live");
+  for (const entry of entries) entry.setAttribute("aria-controls", entry.nextElementSibling.id);
+  examples.addEventListener("click", (event) => {
+    const entry = event.target.closest(".entry");
+    if (!entry || event.metaKey || event.ctrlKey || event.shiftKey) return;
     event.preventDefault();
-    choose(tab);
-    history.replaceState(null, "", tab.hash);
+    const top = entry.getBoundingClientRect().top;
+    open(isOpen(entry) && !columns.matches ? null : entry);
+    history.replaceState(null, "", isOpen(entry) ? entry.hash : location.pathname + location.search);
+    // The row stays under the finger when another one closes above it.
+    scrollBy({ top: entry.getBoundingClientRect().top - top, behavior: "instant" });
   });
-  picker.addEventListener("keydown", (event) => {
-    const step = { ArrowRight: 1, ArrowLeft: -1 }[event.key];
-    if (!step) return;
-    event.preventDefault();
-    const next = tabs.at((tabs.indexOf(event.target) + step) % tabs.length);
-    next.focus();
-    next.click();
-  });
+
   const arrive = () => {
-    const tab = named();
-    if (!tab) return;
-    choose(tab);
-    picker.scrollIntoView();
+    const entry = entries.find((entry) => entry.hash === location.hash);
+    if (!entry) return;
+    open(entry);
+    entry.nextElementSibling.scrollIntoView({ behavior: "instant" });
   };
-  addEventListener("hashchange", arrive);
-  choose(tabs[0]);
+  open(null);
+  settle();
   arrive();
+  addEventListener("hashchange", arrive);
+  columns.addEventListener("change", settle);
 }
 
 // The map: a message goes straight to Marco, or waits in the home node until he is back.

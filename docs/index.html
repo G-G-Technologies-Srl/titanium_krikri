@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Krikri, messaggi e file riservati da persona a persona</title>
-<meta name="description" content="Messaggi e file cifrati tra amici, professionisti e istituzioni, da computer a computer. Nessun server conserva le conversazioni di tutti.">
+<meta name="description" content="Messaggi e file cifrati tra amici, professionisti e istituzioni, da computer a computer. Nessun server centrale conserva le conversazioni.">
 <meta name="author" content="G&amp;G Technologies S.r.l.">
 <meta name="theme-color" content="#0d1220" media="(prefers-color-scheme: dark)">
 <meta name="theme-color" content="#f6f8fc" media="(prefers-color-scheme: light)">
@@ -16,7 +16,7 @@
 <meta property="og:site_name" content="Krikri">
 <meta property="og:locale" content="it_IT">
 <meta property="og:title" content="Krikri, messaggi e file riservati da persona a persona">
-<meta property="og:description" content="Messaggi e file cifrati tra amici, professionisti e istituzioni, da computer a computer. Nessun server conserva le conversazioni di tutti.">
+<meta property="og:description" content="Messaggi e file cifrati tra amici, professionisti e istituzioni, da computer a computer. Nessun server centrale conserva le conversazioni.">
 <meta property="og:url" content="https://ggtechnologies.sm/titanium_krikri/">
 <meta property="og:image" content="https://ggtechnologies.sm/titanium_krikri/assets/card-it.png">
 <meta property="og:image:width" content="1200">
@@ -27,7 +27,7 @@
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <link rel="stylesheet" href="assets/tokens.css">
 <link rel="stylesheet" href="assets/site.css">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://ggtechnologies.sm/#organization", "name": "G&G Technologies S.r.l.", "url": "https://ggtechnologies.sm/"}, {"@type": "WebSite", "@id": "https://ggtechnologies.sm/titanium_krikri/#website", "name": "Krikri", "url": "https://ggtechnologies.sm/titanium_krikri/", "inLanguage": ["it", "en"], "publisher": {"@id": "https://ggtechnologies.sm/#organization"}}, {"@type": "FAQPage", "@id": "https://ggtechnologies.sm/titanium_krikri/", "url": "https://ggtechnologies.sm/titanium_krikri/", "name": "Krikri, messaggi e file riservati da persona a persona", "inLanguage": "it", "description": "Messaggi e file cifrati tra amici, professionisti e istituzioni, da computer a computer. Nessun server conserva le conversazioni di tutti.", "isPartOf": {"@id": "https://ggtechnologies.sm/titanium_krikri/#website"}, "mainEntity": [{"@type": "Question", "name": "Chi può leggere una conversazione?", "acceptedAnswer": {"@type": "Answer", "text": "Le persone che ne fanno parte e, se lo usate, il vostro nodo di casa. Il relay inoltra dati cifrati e non può leggerli."}}, {"@type": "Question", "name": "Serve un numero di telefono?", "acceptedAnswer": {"@type": "Answer", "text": "No. L'app crea la vostra identità, una chiave, direttamente sul computer. Per entrare in una conversazione basta un invito."}}, {"@type": "Question", "name": "È adatta al segreto professionale?", "acceptedAnswer": {"@type": "Answer", "text": "È pensata anche per chi ha obblighi di riservatezza: le conversazioni restano sui computer di chi ne fa parte. Il rispetto delle regole della vostra professione dipende però anche da come proteggete quei computer, e spetta a voi valutarlo."}}, {"@type": "Question", "name": "Resiste ai computer quantistici?", "acceptedAnswer": {"@type": "Answer", "text": "Le connessioni tra i computer usano uno scambio di chiavi ibrido, che unisce una curva ellittica di oggi (P-384) a ML-KEM-1024, uno standard post-quantistico del NIST. I contenuti sono cifrati con chiavi da 256 bit, una misura che gli attacchi quantistici conosciuti non rendono praticabile da violare. Per gli inviti, le chiavi delle conversazioni e le firme il passaggio è previsto."}}, {"@type": "Question", "name": "Su quali sistemi sarà disponibile?", "acceptedAnswer": {"@type": "Answer", "text": "Prima su macOS, Windows e Linux, poi su Android e iOS. Per informazioni potete scrivere a info@ggtechnologies.sm."}}]}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://ggtechnologies.sm/#organization", "name": "G&G Technologies S.r.l.", "url": "https://ggtechnologies.sm/"}, {"@type": "WebSite", "@id": "https://ggtechnologies.sm/titanium_krikri/#website", "name": "Krikri", "url": "https://ggtechnologies.sm/titanium_krikri/", "inLanguage": ["it", "en"], "publisher": {"@id": "https://ggtechnologies.sm/#organization"}}, {"@type": "FAQPage", "@id": "https://ggtechnologies.sm/titanium_krikri/", "url": "https://ggtechnologies.sm/titanium_krikri/", "name": "Krikri, messaggi e file riservati da persona a persona", "inLanguage": "it", "description": "Messaggi e file cifrati tra amici, professionisti e istituzioni, da computer a computer. Nessun server centrale conserva le conversazioni.", "isPartOf": {"@id": "https://ggtechnologies.sm/titanium_krikri/#website"}, "mainEntity": [{"@type": "Question", "name": "Chi può leggere una conversazione?", "acceptedAnswer": {"@type": "Answer", "text": "Le persone che ne fanno parte e, se lo usate, il vostro nodo di casa. Il relay inoltra dati cifrati e non può leggerli."}}, {"@type": "Question", "name": "Serve un numero di telefono?", "acceptedAnswer": {"@type": "Answer", "text": "No. L'app crea la vostra identità direttamente sul computer, senza legarla a un numero. Per entrare in una conversazione basta un invito."}}, {"@type": "Question", "name": "È adatta al segreto professionale?", "acceptedAnswer": {"@type": "Answer", "text": "È pensata anche per chi ha obblighi di riservatezza: le conversazioni restano sui computer di chi ne fa parte. Il rispetto delle regole della vostra professione dipende però anche da come proteggete quei computer, e spetta a voi valutarlo."}}, {"@type": "Question", "name": "Resiste ai computer quantistici?", "acceptedAnswer": {"@type": "Answer", "text": "In parte. Messaggi e file, mentre viaggiano da un computer all'altro, sono già protetti da due serrature, e una è progettata per resistere a quei computer. Gli inviti, le chiavi delle conversazioni e le firme usano ancora solo la crittografia di oggi: la nuova arriverà anche lì. Per chi vuole i nomi tecnici: scambio di chiavi ibrido P-384 e ML-KEM-1024, uno standard del NIST, e contenuti cifrati con chiavi da 256 bit."}}, {"@type": "Question", "name": "Su quali sistemi sarà disponibile?", "acceptedAnswer": {"@type": "Answer", "text": "Prima su macOS, Windows e Linux, poi su Android e iOS. Per informazioni potete scrivere a info@ggtechnologies.sm."}}]}]}</script>
 <script src="assets/theme.js"></script>
 <script src="assets/site.js" defer></script>
 </head>
@@ -40,6 +40,14 @@
   <symbol id="i-work" viewBox="0 0 24 24"><path d="M4 8h16a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1ZM8.5 8V5a1 1 0 0 1 1-1h5a1 1 0 0 1 1 1v3M3 13h18"/></symbol>
   <symbol id="i-company" viewBox="0 0 24 24"><path d="M5 21V4a1 1 0 0 1 1-1h8a1 1 0 0 1 1 1v17M15 10h3a1 1 0 0 1 1 1v10M3 21h18M8.5 7.500h3M8.5 12h3M8.5 16.500h3"/></symbol>
   <symbol id="i-institution" viewBox="0 0 24 24"><path d="M3 9l9-6 9 6ZM5.5 12v5.500M10 12v5.500M14 12v5.500M18.5 12v5.500M3 21h18"/></symbol>
+  <symbol id="i-law" viewBox="0 0 24 24"><path d="M12 4v16M7.500 20h9M5 7h14M5 7l-2.500 6a2.600 2.600 0 0 0 5 0ZM19 7l-2.500 6a2.600 2.600 0 0 0 5 0Z"/></symbol>
+  <symbol id="i-judge" viewBox="0 0 24 24"><path d="M13.500 3l7 7-3.500 3.500-7-7ZM11.700 8.300l-8 8a1.700 1.700 0 0 0 0 2.400l.6.6a1.700 1.700 0 0 0 2.400 0l8-8M13 21h8"/></symbol>
+  <symbol id="i-accounts" viewBox="0 0 24 24"><path d="M6 3h12a1 1 0 0 1 1 1v16a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1ZM8.500 7.500h7M8.500 12.500h.01M12 12.500h.01M15.500 12.500h.01M8.500 16.500h.01M12 16.500h.01M15.500 16.500h.01"/></symbol>
+  <symbol id="i-health" viewBox="0 0 24 24"><path d="M12 20.500C5 16 3 12.300 3 9a4.600 4.600 0 0 1 9-1.500A4.600 4.600 0 0 1 21 9c0 3.300-2 7-9 11.500ZM6.500 12h3l1.500-2.500 2 5 1.500-2.500h3"/></symbol>
+  <symbol id="i-lab" viewBox="0 0 24 24"><path d="M9 3h6M10.500 3v6L5 18.500A1.700 1.700 0 0 0 6.500 21h11a1.700 1.700 0 0 0 1.500-2.500L13.500 9V3M7.500 15h9"/></symbol>
+  <symbol id="i-design" viewBox="0 0 24 24"><path d="M4 3.500V20h16.500ZM8 13.500V16h2.500"/></symbol>
+  <symbol id="i-idea" viewBox="0 0 24 24"><path d="M9 17.500c0-2.200-3-3.500-3-7.500a6 6 0 0 1 12 0c0 4-3 5.300-3 7.500ZM10 21h4"/></symbol>
+  <symbol id="i-press" viewBox="0 0 24 24"><path d="M12 3a3 3 0 0 1 3 3v5a3 3 0 0 1-6 0V6a3 3 0 0 1 3-3ZM6 11a6 6 0 0 0 12 0M12 17v4M9 21h6"/></symbol>
   <symbol id="i-study" viewBox="0 0 24 24"><path d="M2 9l10-5 10 5-10 5ZM6 11.500V17c3 2.7 9 2.7 12 0v-5.500M22 9v6"/></symbol>
 </svg>
 <a class="skip" href="#content">Vai al contenuto</a>
@@ -66,7 +74,7 @@
     <div>
       <p class="kicker">Messaggi e file riservati</p>
       <h1>Le vostre conversazioni restano <em>tra voi</em>.</h1>
-      <p class="lead">Con Krikri messaggi e file passano, cifrati, dal vostro computer a quello di chi li riceve. Le conversazioni restano sui computer di chi ne fa parte: nessun server conserva quelle di tutti.</p>
+      <p class="lead">Con Krikri messaggi e file passano, cifrati, dal vostro computer a quello di chi li riceve. Le conversazioni restano sui computer di chi ne fa parte: non c&#x27;è un server centrale che le conserva.</p>
       <p class="actions"><a class="btn" href="#how">Come funziona</a><a class="btn ghost" href="#uses">Per chi è</a></p>
       <p class="note">In arrivo per macOS, Windows e Linux.</p>
     </div>
@@ -121,136 +129,100 @@
       <article class="card use"><svg class="icon" aria-hidden="true"><use href="#i-play"/></svg><h3>Gioco e passioni</h3><p>La squadra, il torneo, il gruppo di lettura: ci si organizza in piccoli gruppi, con file e reazioni.</p></article>
       <article class="card use"><svg class="icon" aria-hidden="true"><use href="#i-work"/></svg><h3>Professionisti</h3><p>Avvocati, medici, commercialisti e giornalisti scambiano documenti con clienti, pazienti e fonti.</p></article>
       <article class="card use"><svg class="icon" aria-hidden="true"><use href="#i-company"/></svg><h3>Aziende</h3><p>Offerte, brevetti, contratti e trattative restano tra chi li prepara e chi li decide.</p></article>
-      <article class="card use"><svg class="icon" aria-hidden="true"><use href="#i-institution"/></svg><h3>Istituzioni ed enti</h3><p>Uffici, delegazioni e persone con un incarico pubblico hanno un canale riservato, che può appoggiarsi a un computer in sede.</p></article>
+      <article class="card use"><svg class="icon" aria-hidden="true"><use href="#i-institution"/></svg><h3>Istituzioni ed enti</h3><p>Uffici, delegazioni e persone con un incarico pubblico parlano in modo riservato, e i messaggi possono passare da un computer tenuto in sede.</p></article>
       <article class="card use"><svg class="icon" aria-hidden="true"><use href="#i-study"/></svg><h3>Istituti e ricerca</h3><p>Docenti, ricercatori e commissioni si passano bozze, dati e valutazioni prima della pubblicazione.</p></article>
     </div>
   </div>
 </section>
 
-<section class="professions">
+<section class="after">
   <div class="wrap">
-    <p class="kicker">Per professione</p>
-    <h2>Il vostro lavoro, i vostri documenti</h2>
-    <p class="lead">Scegliete una professione: trovate i documenti che passano di mano ogni giorno e la funzione di Krikri che può servire di più.</p>
-    <nav class="picker" id="picker" aria-label="Per professione"><a href="#avvocati">Avvocati</a><a href="#giudici">Giudici e magistrati</a><a href="#commercialisti">Commercialisti</a><a href="#medici">Medici</a><a href="#dirigenti">Dirigenti</a><a href="#ricercatori">Ricercatori</a><a href="#progettisti">Ingegneri e architetti</a><a href="#inventori">Inventori e brevetti</a><a href="#giornalisti">Giornalisti</a></nav>
-    <article class="profession" id="avvocati">
-      <div>
-        <p class="pill">Avvocati</p>
+    <p class="kicker">Esempi</p>
+    <h2>Dagli amici al lavoro, conversazioni che restano private</h2>
+    <p class="lead">Aprite una voce: trovate che cosa ci si dice, i file che passano di mano e la funzione di Krikri che può servire di più.</p>
+    <div class="examples" id="examples" style="--entries:10">
+      <a class="entry" href="#amici"><svg class="icon" aria-hidden="true"><use href="#i-friends"/></svg>Tra amici</a>
+      <article id="amici">
+        <h3>Le cose che restano nel gruppo</h3>
+        <p>Le foto delle vacanze, il regalo da organizzare di nascosto, la chat del torneo: ci siete voi e chi avete invitato.</p>
+        <div class="exchange"><p class="msg">Sabato festa a sorpresa per Giulia. Lei non sa niente!</p><p class="msg mine">Bocca cucita. Porto io la torta.</p></div>
+        <ul class="documents"><li><svg class="icon" aria-hidden="true"><use href="#i-file"/></svg>Foto di Lisbona.zip</li><li><svg class="icon" aria-hidden="true"><use href="#i-file"/></svg>Regalo per Giulia.docx</li><li><svg class="icon" aria-hidden="true"><use href="#i-file"/></svg>Video del compleanno.mp4</li></ul>
+        <p class="but"><strong>Utile qui: Invito monouso</strong>Ogni invito fa entrare una persona sola. Una volta usato, non serve più a nessun altro.</p>
+      </article>
+      <a class="entry" href="#avvocati"><svg class="icon" aria-hidden="true"><use href="#i-law"/></svg>Avvocati</a>
+      <article id="avvocati">
         <h3>Con il cliente, dal primo parere all&#x27;accordo</h3>
         <p>Strategie, pareri e trattative si discutono direttamente con il cliente o con un collega, e i documenti non restano in un archivio online.</p>
+        <div class="exchange"><p class="msg">La controparte propone un accordo. Che cosa mi consiglia?</p><p class="msg mine">Non risponda ancora: le spiego i due punti deboli.</p></div>
+        <ul class="documents"><li><svg class="icon" aria-hidden="true"><use href="#i-file"/></svg>Cartella giuridica.pdf</li><li><svg class="icon" aria-hidden="true"><use href="#i-file"/></svg>Parere legale.pdf</li><li><svg class="icon" aria-hidden="true"><use href="#i-file"/></svg>Proposta di accordo.docx</li></ul>
         <p class="but"><strong>Utile qui: Codice di confronto</strong>Prima di inviare un documento, verificate che dall&#x27;altra parte ci sia davvero il vostro cliente.</p>
-      </div>
-      <ul class="transfers">
-        <li class="card"><svg class="icon" aria-hidden="true"><use href="#i-file"/></svg><b>Cartella giuridica.pdf</b></li>
-        <li class="card"><svg class="icon" aria-hidden="true"><use href="#i-file"/></svg><b>Parere legale.pdf</b></li>
-        <li class="card"><svg class="icon" aria-hidden="true"><use href="#i-file"/></svg><b>Proposta di accordo.docx</b></li>
-      </ul>
-    </article>
-    <article class="profession" id="giudici">
-      <div>
-        <p class="pill">Giudici e magistrati</p>
+      </article>
+      <a class="entry" href="#giudici"><svg class="icon" aria-hidden="true"><use href="#i-judge"/></svg>Giudici e magistrati</a>
+      <article id="giudici">
         <h3>Il confronto tra colleghi, prima della decisione</h3>
         <p>Note di studio e bozze si scambiano tra poche persone, che si sono riconosciute prima di cominciare.</p>
+        <div class="exchange"><p class="msg">Sul secondo motivo ho un dubbio: ne parliamo prima dell&#x27;udienza?</p><p class="msg mine">Sì, le mando la mia nota di studio.</p></div>
+        <ul class="documents"><li><svg class="icon" aria-hidden="true"><use href="#i-file"/></svg>Nota di studio.docx</li><li><svg class="icon" aria-hidden="true"><use href="#i-file"/></svg>Bozza di provvedimento.docx</li><li><svg class="icon" aria-hidden="true"><use href="#i-file"/></svg>Rassegna di giurisprudenza.pdf</li></ul>
         <p class="but"><strong>Utile qui: Messaggi a scadenza</strong>Un appunto di lavoro può togliersi da solo dopo un&#x27;ora, un giorno o un mese.</p>
-      </div>
-      <ul class="transfers">
-        <li class="card"><svg class="icon" aria-hidden="true"><use href="#i-file"/></svg><b>Nota di studio.docx</b></li>
-        <li class="card"><svg class="icon" aria-hidden="true"><use href="#i-file"/></svg><b>Bozza di provvedimento.docx</b></li>
-        <li class="card"><svg class="icon" aria-hidden="true"><use href="#i-file"/></svg><b>Rassegna di giurisprudenza.pdf</b></li>
-      </ul>
-    </article>
-    <article class="profession" id="commercialisti">
-      <div>
-        <p class="pill">Commercialisti</p>
+      </article>
+      <a class="entry" href="#commercialisti"><svg class="icon" aria-hidden="true"><use href="#i-accounts"/></svg>Commercialisti</a>
+      <article id="commercialisti">
         <h3>I numeri dei clienti, tra lo studio e chi li affida</h3>
         <p>Bilanci, dichiarazioni e buste paga arrivano in una sola conversazione, senza allegati sparsi tra più caselle di posta.</p>
+        <div class="exchange"><p class="msg">Vorrei cedere una quota della società. Quanto pago di tasse?</p><p class="msg mine">Dipende da come la cediamo: le preparo due ipotesi.</p></div>
+        <ul class="documents"><li><svg class="icon" aria-hidden="true"><use href="#i-file"/></svg>Bilancio 2026.xlsx</li><li><svg class="icon" aria-hidden="true"><use href="#i-file"/></svg>Dichiarazione dei redditi.pdf</li><li><svg class="icon" aria-hidden="true"><use href="#i-file"/></svg>Buste paga dicembre.zip</li></ul>
         <p class="but"><strong>Utile qui: Nodo di casa</strong>Un computer acceso in studio riceve i documenti anche la sera, e ve li consegna quando vi ricollegate.</p>
-      </div>
-      <ul class="transfers">
-        <li class="card"><svg class="icon" aria-hidden="true"><use href="#i-file"/></svg><b>Bilancio 2026.xlsx</b></li>
-        <li class="card"><svg class="icon" aria-hidden="true"><use href="#i-file"/></svg><b>Dichiarazione dei redditi.pdf</b></li>
-        <li class="card"><svg class="icon" aria-hidden="true"><use href="#i-file"/></svg><b>Buste paga dicembre.zip</b></li>
-      </ul>
-    </article>
-    <article class="profession" id="medici">
-      <div>
-        <p class="pill">Medici</p>
+      </article>
+      <a class="entry" href="#medici"><svg class="icon" aria-hidden="true"><use href="#i-health"/></svg>Medici</a>
+      <article id="medici">
         <h3>Un consulto tra colleghi, una risposta al paziente</h3>
         <p>Referti e immagini si condividono con uno specialista o con il paziente, in una conversazione verificata.</p>
-        <p class="but"><strong>Utile qui: Cancella per tutti</strong>Finito il consulto potete cancellare i messaggi: ogni copia aggiornata dell&#x27;app toglie il testo e chiude i file.</p>
-      </div>
-      <ul class="transfers">
-        <li class="card"><svg class="icon" aria-hidden="true"><use href="#i-file"/></svg><b>Cartella clinica.pdf</b></li>
-        <li class="card"><svg class="icon" aria-hidden="true"><use href="#i-file"/></svg><b>Radiografia ginocchio.zip</b></li>
-        <li class="card"><svg class="icon" aria-hidden="true"><use href="#i-file"/></svg><b>Referto cardiologico.pdf</b></li>
-      </ul>
-    </article>
-    <article class="profession" id="dirigenti">
-      <div>
-        <p class="pill">Dirigenti</p>
+        <div class="exchange"><p class="msg">Vorrei un tuo parere su questa radiografia, prima di operare.</p><p class="msg mine">La guardo stasera e ti chiamo domattina.</p></div>
+        <ul class="documents"><li><svg class="icon" aria-hidden="true"><use href="#i-file"/></svg>Cartella clinica.pdf</li><li><svg class="icon" aria-hidden="true"><use href="#i-file"/></svg>Radiografia ginocchio.zip</li><li><svg class="icon" aria-hidden="true"><use href="#i-file"/></svg>Referto cardiologico.pdf</li></ul>
+        <p class="but"><strong>Utile qui: Cancella per tutti</strong>Finito il consulto potete cancellare i messaggi: spariscono anche dai computer degli altri, appena si collegano. Resta ciò che è già stato salvato altrove.</p>
+      </article>
+      <a class="entry" href="#dirigenti"><svg class="icon" aria-hidden="true"><use href="#i-work"/></svg>Dirigenti</a>
+      <article id="dirigenti">
         <h3>Le decisioni, prima che diventino pubbliche</h3>
         <p>Acquisizioni, piani e nomine si preparano tra poche persone, senza passare da catene di posta che si allungano a ogni risposta.</p>
+        <div class="exchange"><p class="msg">L&#x27;offerta è pronta. Per ora lo sappiamo in quattro.</p><p class="msg mine">Bene, ne parliamo solo qui fino alla firma.</p></div>
+        <ul class="documents"><li><svg class="icon" aria-hidden="true"><use href="#i-file"/></svg>Piano industriale.pptx</li><li><svg class="icon" aria-hidden="true"><use href="#i-file"/></svg>Lettera di intenti.pdf</li><li><svg class="icon" aria-hidden="true"><use href="#i-file"/></svg>Verbale del consiglio.pdf</li></ul>
         <p class="but"><strong>Utile qui: Piccoli gruppi</strong>Il consiglio, la direzione o chi segue una trattativa: ognuno entra con il proprio invito.</p>
-      </div>
-      <ul class="transfers">
-        <li class="card"><svg class="icon" aria-hidden="true"><use href="#i-file"/></svg><b>Piano industriale.pptx</b></li>
-        <li class="card"><svg class="icon" aria-hidden="true"><use href="#i-file"/></svg><b>Lettera di intenti.pdf</b></li>
-        <li class="card"><svg class="icon" aria-hidden="true"><use href="#i-file"/></svg><b>Verbale del consiglio.pdf</b></li>
-      </ul>
-    </article>
-    <article class="profession" id="ricercatori">
-      <div>
-        <p class="pill">Ricercatori</p>
+      </article>
+      <a class="entry" href="#ricercatori"><svg class="icon" aria-hidden="true"><use href="#i-lab"/></svg>Ricercatori</a>
+      <article id="ricercatori">
         <h3>I risultati, prima della pubblicazione</h3>
         <p>Dati, bozze e valutazioni passano tra i gruppi di lavoro quando l&#x27;articolo non è ancora pubblico.</p>
+        <div class="exchange"><p class="msg">Il terzo esperimento conferma l&#x27;ipotesi!</p><p class="msg mine">Ottimo. Aspettiamo a dirlo finché non esce l&#x27;articolo.</p></div>
+        <ul class="documents"><li><svg class="icon" aria-hidden="true"><use href="#i-file"/></svg>Dati sperimentali.csv</li><li><svg class="icon" aria-hidden="true"><use href="#i-file"/></svg>Bozza dell&#x27;articolo.docx</li><li><svg class="icon" aria-hidden="true"><use href="#i-file"/></svg>Revisione.pdf</li></ul>
         <p class="but"><strong>Utile qui: File di qualunque tipo</strong>Tabelle, immagini o codice: ogni formato va bene, fino a 100 MB per file.</p>
-      </div>
-      <ul class="transfers">
-        <li class="card"><svg class="icon" aria-hidden="true"><use href="#i-file"/></svg><b>Dati sperimentali.csv</b></li>
-        <li class="card"><svg class="icon" aria-hidden="true"><use href="#i-file"/></svg><b>Bozza dell&#x27;articolo.docx</b></li>
-        <li class="card"><svg class="icon" aria-hidden="true"><use href="#i-file"/></svg><b>Revisione.pdf</b></li>
-      </ul>
-    </article>
-    <article class="profession" id="progettisti">
-      <div>
-        <p class="pill">Ingegneri e architetti</p>
+      </article>
+      <a class="entry" href="#progettisti"><svg class="icon" aria-hidden="true"><use href="#i-design"/></svg>Ingegneri e architetti</a>
+      <article id="progettisti">
         <h3>Il progetto, dallo studio al cantiere</h3>
         <p>Disegni, computi e relazioni arrivano a chi approva e a chi costruisce, senza caricarli su un servizio online.</p>
+        <div class="exchange"><p class="msg">Il cliente chiede una variante al secondo piano.</p><p class="msg mine">Ti mando la tavola nuova, non ancora approvata.</p></div>
+        <ul class="documents"><li><svg class="icon" aria-hidden="true"><use href="#i-file"/></svg>Progetto esecutivo.dwg</li><li><svg class="icon" aria-hidden="true"><use href="#i-file"/></svg>Computo metrico.xlsx</li><li><svg class="icon" aria-hidden="true"><use href="#i-file"/></svg>Relazione tecnica.pdf</li></ul>
         <p class="but"><strong>Utile qui: Invio che riprende</strong>Se la rete del cantiere cade, il file riparte da dove si era fermato.</p>
-      </div>
-      <ul class="transfers">
-        <li class="card"><svg class="icon" aria-hidden="true"><use href="#i-file"/></svg><b>Progetto esecutivo.dwg</b></li>
-        <li class="card"><svg class="icon" aria-hidden="true"><use href="#i-file"/></svg><b>Computo metrico.xlsx</b></li>
-        <li class="card"><svg class="icon" aria-hidden="true"><use href="#i-file"/></svg><b>Relazione tecnica.pdf</b></li>
-      </ul>
-    </article>
-    <article class="profession" id="inventori">
-      <div>
-        <p class="pill">Inventori e brevetti</p>
+      </article>
+      <a class="entry" href="#inventori"><svg class="icon" aria-hidden="true"><use href="#i-idea"/></svg>Inventori e brevetti</a>
+      <article id="inventori">
         <h3>Un&#x27;idea da proteggere, prima del deposito</h3>
         <p>Fino al deposito un&#x27;invenzione va tenuta riservata: disegni e rivendicazioni passano solo tra chi l&#x27;ha ideata e chi ne segue il brevetto.</p>
-        <p class="but"><strong>Utile qui: Una chiave per ogni file</strong>Ogni documento è cifrato con una chiave propria, che viaggia dentro il messaggio cifrato.</p>
-      </div>
-      <ul class="transfers">
-        <li class="card"><svg class="icon" aria-hidden="true"><use href="#i-file"/></svg><b>Domanda di brevetto.pdf</b></li>
-        <li class="card"><svg class="icon" aria-hidden="true"><use href="#i-file"/></svg><b>Rivendicazioni.docx</b></li>
-        <li class="card"><svg class="icon" aria-hidden="true"><use href="#i-file"/></svg><b>Disegni tecnici.pdf</b></li>
-      </ul>
-    </article>
-    <article class="profession" id="giornalisti">
-      <div>
-        <p class="pill">Giornalisti</p>
+        <div class="exchange"><p class="msg">Posso mostrare il prototipo in fiera?</p><p class="msg mine">Prima depositiamo la domanda, poi lo mostra.</p></div>
+        <ul class="documents"><li><svg class="icon" aria-hidden="true"><use href="#i-file"/></svg>Domanda di brevetto.pdf</li><li><svg class="icon" aria-hidden="true"><use href="#i-file"/></svg>Rivendicazioni.docx</li><li><svg class="icon" aria-hidden="true"><use href="#i-file"/></svg>Disegni tecnici.pdf</li></ul>
+        <p class="but"><strong>Utile qui: Una chiave per ogni file</strong>Ogni documento è chiuso con una chiave diversa, che riceve solo chi fa parte della conversazione.</p>
+      </article>
+      <a class="entry" href="#giornalisti"><svg class="icon" aria-hidden="true"><use href="#i-press"/></svg>Giornalisti</a>
+      <article id="giornalisti">
         <h3>Con le fonti, senza scambiarsi il numero</h3>
         <p>Documenti e testimonianze arrivano in una conversazione che comincia con un invito, senza numeri di telefono.</p>
-        <p class="but"><strong>Utile qui: Nascondi il mio IP</strong>Chi lo attiva non mostra il proprio indirizzo ai contatti. Il relay però lo vede, e sa chi parla con chi e quando.</p>
-      </div>
-      <ul class="transfers">
-        <li class="card"><svg class="icon" aria-hidden="true"><use href="#i-file"/></svg><b>Intervista.m4a</b></li>
-        <li class="card"><svg class="icon" aria-hidden="true"><use href="#i-file"/></svg><b>Documenti della fonte.zip</b></li>
-        <li class="card"><svg class="icon" aria-hidden="true"><use href="#i-file"/></svg><b>Bozza dell&#x27;inchiesta.docx</b></li>
-      </ul>
-    </article>
-    <p class="note">Gli atti che per legge seguono un canale preciso, come i depositi telematici, vanno su quel canale.</p>
+        <div class="exchange"><p class="msg">Ho i documenti, ma il mio nome non deve uscire.</p><p class="msg mine">Resta tra noi. Cominciamo da quello che ha visto.</p></div>
+        <ul class="documents"><li><svg class="icon" aria-hidden="true"><use href="#i-file"/></svg>Intervista.m4a</li><li><svg class="icon" aria-hidden="true"><use href="#i-file"/></svg>Documenti della fonte.zip</li><li><svg class="icon" aria-hidden="true"><use href="#i-file"/></svg>Bozza dell&#x27;inchiesta.docx</li></ul>
+        <p class="but"><strong>Utile qui: Nascondi il mio IP</strong>I contatti non vedono da quale rete vi collegate. Lo vede però il relay, il server di passaggio, che sa anche chi parla con chi e quando.</p>
+      </article>
+    </div>
+    <p class="note">Gli atti che per legge vanno inviati in un modo preciso, come i depositi telematici, continuano a passare da lì.</p>
   </div>
 </section>
 
@@ -270,7 +242,7 @@
       <div class="side">
         <p id="mapText" role="status">Marco è acceso. Inviategli un messaggio, poi spegnete il suo computer e riprovate.</p>
         <p class="actions"><button class="btn" id="send" type="button">Invia un messaggio</button><button class="btn ghost" id="power" type="button">Spegni Marco</button></p>
-        <p class="note">Se le due reti non permettono un collegamento diretto, i dati passano da un relay: un server che li inoltra cifrati e non può leggerli.</p>
+        <p class="note">Se le due reti non permettono un collegamento diretto, i dati passano da un relay, cioè un server di passaggio: li riceve già cifrati e non può leggerli.</p>
       </div>
     </div>
     <div class="grid three">
@@ -287,7 +259,7 @@
       <p class="kicker">Condivisione di file</p>
       <h2>Inviare un file riservato, senza caricarlo su un archivio online</h2>
       <p class="lead">Un brevetto, una cartella giuridica, un progetto, una radiografia: il file va da chi lo manda a chi lo riceve, con la stessa protezione dei messaggi.</p>
-      <ul class="ticks"><li>Ogni file ha una chiave propria, che viaggia dentro il messaggio cifrato.</li><li>Potete inviare file di qualunque tipo, fino a 100 MB.</li><li>Se l&#x27;invio si interrompe, riprende da dove si era fermato.</li><li>Con il nodo di casa il file arriva anche se nel frattempo spegnete il computer.</li></ul>
+      <ul class="ticks"><li>Ogni file è chiuso con una chiave diversa, che riceve solo chi fa parte della conversazione.</li><li>Potete inviare file di qualunque tipo, fino a 100 MB.</li><li>Se l&#x27;invio si interrompe, riprende da dove si era fermato.</li><li>Con il nodo di casa il file arriva anche se nel frattempo spegnete il computer.</li></ul>
     </div>
     <div class="transfers" aria-hidden="true">
       <div class="card"><svg class="icon"><use href="#i-file"/></svg><b>Progetto esecutivo.dwg</b><span>62 MB di 86 MB</span><i style="--done:72%"></i></div>
@@ -301,15 +273,15 @@
 <section class="band" id="limits">
   <div class="wrap">
     <p class="kicker">Sicurezza e privacy</p>
-    <h2>Ogni protezione ha un limite, e lo trovate scritto accanto</h2>
-    <p class="lead">Chi affida a un&#x27;app informazioni riservate deve sapere su che cosa può contare. Per ogni funzione leggete che cosa fa e che cosa non può fare.</p>
+    <h2>Che cosa protegge ogni funzione, e che cosa no</h2>
+    <p class="lead">Chi affida a un&#x27;app informazioni riservate deve sapere su che cosa può contare. Per questo accanto a ogni funzione trovate anche il suo limite.</p>
     <div class="grid two">
-      <article class="card"><h3>Cancella per tutti</h3><p>Cancellate un messaggio, e ogni copia aggiornata dell&#x27;app ne toglie il testo appena si collega. Dall&#x27;app non si aprono più nemmeno i suoi file.</p><p class="but"><strong>Il limite</strong>Non raggiunge le foto dello schermo, le copie di riserva, i file già salvati altrove e le app modificate.</p></article>
+      <article class="card"><h3>Cancella per tutti</h3><p>Cancellate un messaggio, e sparisce anche dai computer degli altri appena si collegano. Nell&#x27;app non si aprono più nemmeno i suoi file.</p><p class="but"><strong>Il limite</strong>Restano le foto dello schermo, le copie di riserva e i file già salvati altrove. E chi usa un&#x27;app vecchia o modificata può conservare il messaggio.</p></article>
       <article class="card"><h3>Messaggi a scadenza</h3><p>Decidete voi quanto dura un messaggio, da un&#x27;ora a un anno. Allo scadere, il testo si toglie da solo.</p><p class="but"><strong>Il limite</strong>Chi lo ha letto può averlo copiato prima.</p></article>
-      <article class="card"><h3>Nascondi il mio IP</h3><p>I contatti non vedono il vostro indirizzo IP, che può rivelare da quale rete vi collegate.</p><p class="but"><strong>Il limite</strong>Lo vede il relay, che sa anche con chi parlate e quando, mai che cosa scrivete.</p></article>
-      <article class="card"><h3>Una seconda identità</h3><p>Potete tenere separati il lavoro e la vita privata: i contatti dell&#x27;una non vedono chiavi né indirizzo in comune con l&#x27;altra.</p><p class="but"><strong>Il limite</strong>Gli orari e il modo di scrivere possono far capire che siete la stessa persona.</p></article>
+      <article class="card"><h3>Nascondi il mio IP</h3><p>L&#x27;indirizzo IP può rivelare da quale rete vi collegate. Con questa funzione i vostri contatti non lo vedono.</p><p class="but"><strong>Il limite</strong>Lo vede il relay, il server di passaggio. Sa anche con chi parlate e quando, mai che cosa scrivete.</p></article>
+      <article class="card"><h3>Una seconda identità</h3><p>Una per il lavoro, una per la vita privata. Hanno chiavi e indirizzi diversi, così i contatti dell&#x27;una non vedono che c&#x27;è anche l&#x27;altra.</p><p class="but"><strong>Il limite</strong>Gli orari e il modo di scrivere possono far capire che siete la stessa persona.</p></article>
     </div>
-    <article class="card quantum"><svg class="mark" aria-hidden="true"><use href="#mark"/></svg><div><span class="pill">Crittografia post-quantistica</span><h3>Connessioni pensate anche per i computer quantistici</h3><p>Una comunicazione cifrata registrata oggi potrebbe essere aperta tra anni, con un computer quantistico. Per questo le connessioni tra i computer usano uno scambio di chiavi ibrido, che unisce la crittografia di oggi a quella post-quantistica: per leggerle bisognerebbe superarle entrambe.</p><p class="but"><strong>Il limite</strong>Riguarda le connessioni. Per gli inviti, le chiavi delle conversazioni e le firme il passaggio è previsto.</p></div></article>
+    <article class="card quantum"><svg class="mark" aria-hidden="true"><use href="#mark"/></svg><div><span class="pill">Crittografia post-quantistica</span><h3>Pensata anche per i computer di domani</h3><p>Qualcuno potrebbe registrare oggi dati cifrati e aprirli tra anni, con un computer quantistico. Per questo Krikri chiude ciò che viaggia da un computer all&#x27;altro con due serrature: quella usata oggi e una nuova, progettata per resistere a quei computer. Per leggere i dati bisognerebbe aprirle entrambe.</p><p class="but"><strong>Il limite</strong>La doppia serratura protegge messaggi e file mentre viaggiano. Gli inviti, le chiavi che aprono le conversazioni e le firme che provano chi ha scritto usano ancora solo la crittografia di oggi: la nuova arriverà anche lì.</p></div></article>
   </div>
 </section>
 
@@ -318,9 +290,9 @@
     <div><p class="kicker">Domande</p><h2>Prima di affidare a Krikri qualcosa di importante</h2></div>
     <div class="faq">
       <details open><summary>Chi può leggere una conversazione?</summary><p>Le persone che ne fanno parte e, se lo usate, il vostro nodo di casa. Il relay inoltra dati cifrati e non può leggerli.</p></details>
-      <details><summary>Serve un numero di telefono?</summary><p>No. L&#x27;app crea la vostra identità, una chiave, direttamente sul computer. Per entrare in una conversazione basta un invito.</p></details>
+      <details><summary>Serve un numero di telefono?</summary><p>No. L&#x27;app crea la vostra identità direttamente sul computer, senza legarla a un numero. Per entrare in una conversazione basta un invito.</p></details>
       <details><summary>È adatta al segreto professionale?</summary><p>È pensata anche per chi ha obblighi di riservatezza: le conversazioni restano sui computer di chi ne fa parte. Il rispetto delle regole della vostra professione dipende però anche da come proteggete quei computer, e spetta a voi valutarlo.</p></details>
-      <details><summary>Resiste ai computer quantistici?</summary><p>Le connessioni tra i computer usano uno scambio di chiavi ibrido, che unisce una curva ellittica di oggi (P-384) a ML-KEM-1024, uno standard post-quantistico del NIST. I contenuti sono cifrati con chiavi da 256 bit, una misura che gli attacchi quantistici conosciuti non rendono praticabile da violare. Per gli inviti, le chiavi delle conversazioni e le firme il passaggio è previsto.</p></details>
+      <details><summary>Resiste ai computer quantistici?</summary><p>In parte. Messaggi e file, mentre viaggiano da un computer all&#x27;altro, sono già protetti da due serrature, e una è progettata per resistere a quei computer. Gli inviti, le chiavi delle conversazioni e le firme usano ancora solo la crittografia di oggi: la nuova arriverà anche lì. Per chi vuole i nomi tecnici: scambio di chiavi ibrido P-384 e ML-KEM-1024, uno standard del NIST, e contenuti cifrati con chiavi da 256 bit.</p></details>
       <details><summary>Su quali sistemi sarà disponibile?</summary><p>Prima su macOS, Windows e Linux, poi su Android e iOS. Per informazioni potete scrivere a info@ggtechnologies.sm.</p></details>
     </div>
   </div>

@@ -12,7 +12,7 @@
 
 <p align="center">
   <b>Krikri</b> è l'app per messaggi e condivisione di file riservati.<br>
-  Tutto passa, cifrato, dal vostro computer a quello di chi lo riceve:<br>nessun server conserva le conversazioni di tutti.
+  Tutto passa, cifrato, dal vostro computer a quello di chi lo riceve:<br>nessun server centrale conserva le conversazioni.
 </p>
 
 <p align="center"><sub>In arrivo per <b>macOS</b> · <b>Windows</b> · <b>Linux</b></sub></p>
@@ -56,7 +56,7 @@ Cambiano le persone e le cose da dirsi. La protezione è la stessa, per una foto
     <td width="33%" valign="top">
       <img src="docs/assets/icon-institution.svg" width="40" alt="">
       <h4>Istituzioni ed enti</h4>
-      <p>Uffici, delegazioni e persone con un incarico pubblico hanno un canale riservato, che può appoggiarsi a un computer in sede.</p>
+      <p>Uffici, delegazioni e persone con un incarico pubblico parlano in modo riservato, e i messaggi possono passare da un computer tenuto in sede.</p>
     </td>
     <td width="33%" valign="top">
       <img src="docs/assets/icon-study.svg" width="40" alt="">
@@ -66,7 +66,7 @@ Cambiano le persone e le cose da dirsi. La protezione è la stessa, per una foto
   </tr>
 </table>
 
-**Per professione:** [Avvocati](https://ggtechnologies.sm/titanium_krikri/#avvocati) · [Giudici e magistrati](https://ggtechnologies.sm/titanium_krikri/#giudici) · [Commercialisti](https://ggtechnologies.sm/titanium_krikri/#commercialisti) · [Medici](https://ggtechnologies.sm/titanium_krikri/#medici) · [Dirigenti](https://ggtechnologies.sm/titanium_krikri/#dirigenti) · [Ricercatori](https://ggtechnologies.sm/titanium_krikri/#ricercatori) · [Ingegneri e architetti](https://ggtechnologies.sm/titanium_krikri/#progettisti) · [Inventori e brevetti](https://ggtechnologies.sm/titanium_krikri/#inventori) · [Giornalisti](https://ggtechnologies.sm/titanium_krikri/#giornalisti)
+**Esempi:** [Tra amici](https://ggtechnologies.sm/titanium_krikri/#amici) · [Avvocati](https://ggtechnologies.sm/titanium_krikri/#avvocati) · [Giudici e magistrati](https://ggtechnologies.sm/titanium_krikri/#giudici) · [Commercialisti](https://ggtechnologies.sm/titanium_krikri/#commercialisti) · [Medici](https://ggtechnologies.sm/titanium_krikri/#medici) · [Dirigenti](https://ggtechnologies.sm/titanium_krikri/#dirigenti) · [Ricercatori](https://ggtechnologies.sm/titanium_krikri/#ricercatori) · [Ingegneri e architetti](https://ggtechnologies.sm/titanium_krikri/#progettisti) · [Inventori e brevetti](https://ggtechnologies.sm/titanium_krikri/#inventori) · [Giornalisti](https://ggtechnologies.sm/titanium_krikri/#giornalisti)
 
 ## Come funziona
 
@@ -80,23 +80,24 @@ Cambiano le persone e le cose da dirsi. La protezione è la stessa, per una foto
 
 Un brevetto, una cartella giuridica, un progetto, una radiografia: il file va da chi lo manda a chi lo riceve.
 
-- **Una chiave per ogni file,** che viaggia dentro il messaggio cifrato.
+- **Una chiave diversa per ogni file,** che riceve solo chi fa parte della conversazione.
 - **File di qualunque tipo,** fino a 100 MB.
 - **Se l'invio si interrompe, riprende** da dove si era fermato.
 - **Nessun archivio online in mezzo:** il file passa da chi lo manda a chi lo riceve, o aspetta nel vostro nodo di casa.
 
-## Che cosa protegge, e fin dove
+## Che cosa protegge ogni funzione, e che cosa no
 
 | Funzione | Che cosa fa | Il limite |
 |---|---|---|
-| **Cancella per tutti** | ogni copia aggiornata dell'app toglie il testo appena si collega | non raggiunge le foto dello schermo, le copie di riserva, i file già salvati altrove e le app modificate |
+| **Cancella per tutti** | il messaggio sparisce anche dai computer degli altri, appena si collegano | restano le foto dello schermo, le copie di riserva e i file già salvati altrove; chi usa un'app vecchia o modificata può conservare il messaggio |
 | **Messaggi a scadenza** | decidete voi la durata, da un'ora a un anno; poi il testo si toglie da solo | chi lo ha letto può averlo copiato prima |
-| **Nascondi il mio IP** | i contatti non vedono il vostro indirizzo | lo vede il relay, il server che inoltra i dati: sa con chi parlate e quando, mai che cosa scrivete |
-| **Una seconda identità** | i contatti non vedono chiavi né indirizzo in comune con la prima | gli orari e il modo di scrivere possono far capire che siete la stessa persona |
+| **Nascondi il mio IP** | i contatti non vedono l'indirizzo IP, che può rivelare da quale rete vi collegate | lo vede il relay, il server di passaggio: sa anche con chi parlate e quando, mai che cosa scrivete |
+| **Una seconda identità** | una per il lavoro, una per la vita privata, con chiavi e indirizzi diversi: i contatti dell'una non vedono che c'è anche l'altra | gli orari e il modo di scrivere possono far capire che siete la stessa persona |
 
-**Crittografia post-quantistica.** Le connessioni tra i computer usano uno scambio di chiavi ibrido, che unisce la
-crittografia di oggi (P-384) a quella post-quantistica (ML-KEM-1024). I contenuti sono cifrati con chiavi da 256 bit. Per
-gli inviti, le chiavi delle conversazioni e le firme il passaggio è previsto.
+**Pensata anche per i computer di domani.** Qualcuno potrebbe registrare oggi dati cifrati e aprirli tra anni, con un
+computer quantistico. Per questo ciò che viaggia da un computer all'altro è chiuso con due serrature: quella usata oggi
+(P-384) e una nuova, post-quantistica (ML-KEM-1024). Gli inviti, le chiavi che aprono le conversazioni e le firme che
+provano chi ha scritto usano ancora solo la crittografia di oggi: la nuova arriverà anche lì.
 
 ## Questo repository
 

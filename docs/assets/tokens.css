@@ -13,6 +13,7 @@
   --bg-soft: light-dark(#eaeef7, #121a2b);
   --panel: light-dark(#ffffff, #172136);
   --panel-2: light-dark(#eef2fa, #1e2a43);
+  --bubble: light-dark(#d9e1f2, #33446b);
   --border: light-dark(rgb(13 18 32 / 0.1), rgb(255 255 255 / 0.09));
   --border-strong: light-dark(rgb(13 18 32 / 0.18), rgb(255 255 255 / 0.17));
   --text: light-dark(#0d1220, #eef1f8);
