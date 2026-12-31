@@ -1,4 +1,4 @@
-<img src="docs/assets/icon.svg" alt="" width="96">
+<img src="docs/assets/app-icon.svg" alt="" width="96">
 
 # Krikri
 
