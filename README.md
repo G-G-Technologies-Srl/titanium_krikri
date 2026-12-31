@@ -51,7 +51,7 @@ Cambiano le persone e le cose da dirsi. La protezione è la stessa, per una foto
     <td width="33%" valign="top">
       <img src="docs/assets/icon-company.svg" width="40" alt="">
       <h4>Aziende</h4>
-      <p>Offerte, contratti e trattative restano tra chi li prepara e chi li decide.</p>
+      <p>Offerte, brevetti, contratti e trattative restano tra chi li prepara e chi li decide.</p>
     </td>
     <td width="33%" valign="top">
       <img src="docs/assets/icon-institution.svg" width="40" alt="">
@@ -66,6 +66,8 @@ Cambiano le persone e le cose da dirsi. La protezione è la stessa, per una foto
   </tr>
 </table>
 
+**Per professione:** [Avvocati](https://ggtechnologies.sm/titanium_krikri/#avvocati) · [Giudici e magistrati](https://ggtechnologies.sm/titanium_krikri/#giudici) · [Commercialisti](https://ggtechnologies.sm/titanium_krikri/#commercialisti) · [Medici](https://ggtechnologies.sm/titanium_krikri/#medici) · [Dirigenti](https://ggtechnologies.sm/titanium_krikri/#dirigenti) · [Ricercatori](https://ggtechnologies.sm/titanium_krikri/#ricercatori) · [Ingegneri e architetti](https://ggtechnologies.sm/titanium_krikri/#progettisti) · [Inventori e brevetti](https://ggtechnologies.sm/titanium_krikri/#inventori) · [Giornalisti](https://ggtechnologies.sm/titanium_krikri/#giornalisti)
+
 ## Come funziona
 
 - **Si entra con un invito,** che vale una volta sola e poi scade. Non serve un numero di telefono.
@@ -75,6 +77,8 @@ Cambiano le persone e le cose da dirsi. La protezione è la stessa, per una foto
 - **A due o in piccoli gruppi,** con file e reazioni.
 
 ## Condivisione di file
+
+Un brevetto, una cartella giuridica, un progetto, una radiografia: il file va da chi lo manda a chi lo riceve.
 
 - **Una chiave per ogni file,** che viaggia dentro il messaggio cifrato.
 - **File di qualunque tipo,** fino a 100 MB.

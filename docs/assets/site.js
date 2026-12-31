@@ -32,6 +32,53 @@ $("theme").addEventListener("click", () => {
   }, { threshold: 0.9 }).observe(icon);
 }
 
+// The professions: one at a time, chosen from the list or by the address of the page.
+{
+  const picker = $("picker"), tabs = [...picker.children], panelOf = (tab) => $(tab.hash.slice(1));
+
+  function choose(chosen) {
+    for (const tab of tabs) {
+      tab.setAttribute("aria-selected", tab === chosen);
+      tab.tabIndex = tab === chosen ? 0 : -1;
+      panelOf(tab).hidden = tab !== chosen;
+    }
+  }
+  const named = () => tabs.find((tab) => tab.hash === location.hash);
+
+  picker.setAttribute("role", "tablist");
+  for (const tab of tabs) {
+    const panel = panelOf(tab);
+    tab.setAttribute("role", "tab");
+    tab.setAttribute("aria-controls", panel.id);
+    panel.setAttribute("role", "tabpanel");
+    panel.setAttribute("aria-label", tab.textContent);
+  }
+  picker.addEventListener("click", (event) => {
+    const tab = event.target.closest("a");
+    if (!tab || event.metaKey || event.ctrlKey || event.shiftKey) return;
+    event.preventDefault();
+    choose(tab);
+    history.replaceState(null, "", tab.hash);
+  });
+  picker.addEventListener("keydown", (event) => {
+    const step = { ArrowRight: 1, ArrowLeft: -1 }[event.key];
+    if (!step) return;
+    event.preventDefault();
+    const next = tabs.at((tabs.indexOf(event.target) + step) % tabs.length);
+    next.focus();
+    next.click();
+  });
+  const arrive = () => {
+    const tab = named();
+    if (!tab) return;
+    choose(tab);
+    picker.scrollIntoView();
+  };
+  addEventListener("hashchange", arrive);
+  choose(tabs[0]);
+  arrive();
+}
+
 // The map: a message goes straight to Marco, or waits in the home node until he is back.
 {
   const map = $("map"), dot = $("dot"), send = $("send"), power = $("power");
@@ -147,7 +194,7 @@ $("theme").addEventListener("click", () => {
   $("play").addEventListener("click", async ({ currentTarget: button }) => {
     button.disabled = true;
     try {
-      // On an iPhone in silent mode the button would seem broken: who presses it wants to hear.
+      // The signal is heard in silent mode too.
       if (navigator.audioSession) navigator.audioSession.type = "playback";
       if (!audio) {
         audio = new AudioContext();

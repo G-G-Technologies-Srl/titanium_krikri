@@ -123,7 +123,21 @@ figcaption { margin-top: 14px; }
 .transfers .card { display: grid; grid-template-columns: auto 1fr auto; gap: 14px; align-items: center; padding: 20px 22px; }
 .transfers span { font-size: 0.88rem; color: var(--faint); }
 .transfers i { grid-column: 1 / -1; height: 6px; border-radius: 6px; background: linear-gradient(var(--accent), var(--accent)) 0 / var(--done) 100% no-repeat var(--border); }
-.transfers .card:nth-child(2) { margin-left: 28px; }
+.transfers .card:nth-child(even) { margin-left: 28px; }
+
+/* Professions */
+.professions { padding-top: 0; }
+.picker { display: flex; flex-wrap: wrap; gap: 10px; margin: 32px 0 24px; }
+.picker a { padding: 9px 18px; border: 1px solid var(--border-strong); border-radius: 999px; font-size: 0.95rem; font-weight: 600; color: var(--muted); transition: color 0.18s, border-color 0.18s; }
+.picker a:hover { color: var(--text); border-color: var(--accent); }
+.picker a[aria-selected="true"] { border-color: transparent; background: var(--gradient) border-box; color: var(--on-accent); }
+.profession { display: grid; grid-template-columns: 1.1fr 1fr; gap: clamp(24px, 4vw, 44px); align-items: center; margin-bottom: 20px; padding: clamp(22px, 3vw, 36px); border: 1px solid var(--border); border-radius: var(--radius-lg); background: linear-gradient(170deg, var(--panel-2), var(--panel) 60%); }
+.profession[hidden] { display: none; }
+.profession h3 { margin-top: 16px; font: 600 clamp(1.35rem, 2.4vw, 1.7rem)/1.2 var(--font-display); text-wrap: balance; }
+.profession p:not(.pill) { color: var(--muted); }
+.profession .but { margin-top: 20px; padding-top: 18px; border-top: 1px solid var(--border); font-size: 0.96rem; }
+.profession .transfers { gap: 12px; list-style: none; }
+.profession .card { background: var(--bg); }
 
 /* Questions */
 .top-aligned { grid-template-columns: 1fr 1.5fr; align-items: start; }
@@ -159,21 +173,23 @@ footer { padding: 44px 0 32px; }
 
 @media (max-width: 900px) {
   .links, .echo { display: none; }
-  /* On top of the page: below the window nobody would see it wink. */
+  /* The icon opens the page. */
   .hero .wrap { padding-top: 120px; }
   .app { position: static; }
   .app-icon { left: 24px; top: 0; width: 96px; height: 96px; }
   .app figcaption { padding: 0; }
-  /* Above the text, so that the two marks are in view when the button is pressed. */
+  /* The two marks stay in view with the button. */
   .signal { order: -1; justify-content: start; max-width: 260px; }
-  .split, .map { grid-template-columns: 1fr; }
+  .split, .map, .profession { grid-template-columns: 1fr; }
   .three { grid-template-columns: 1fr 1fr; }
   #mapText { min-height: 0; }
 }
 @media (max-width: 640px) {
   .wrap { padding: 0 18px; }
   .two, .three, .foot, .quantum { grid-template-columns: 1fr; }
-  .transfers .card:nth-child(2) { margin-left: 0; }
+  .transfers .card:nth-child(even) { margin-left: 0; }
+  .picker { gap: 8px; }
+  .picker a { padding: 8px 14px; font-size: 0.9rem; }
   .panes { grid-template-columns: 1fr; }
   .chats { display: none; }
   .app-icon { left: 18px; }
