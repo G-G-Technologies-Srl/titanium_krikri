@@ -85,6 +85,9 @@ h1 em { font-style: normal; background: var(--gradient); -webkit-background-clip
 .write { display: flex; justify-content: space-between; align-items: center; margin-top: 6px; padding: 6px 6px 6px 16px; border: 1px solid var(--border-strong); border-radius: 99px; color: var(--faint); }
 .write i { display: grid; place-items: center; width: 28px; height: 28px; border-radius: 50%; background: var(--accent); color: var(--on-accent); font-weight: 700; }
 figcaption { margin-top: 14px; }
+.app { position: relative; }
+.app-icon { position: absolute; left: -34px; bottom: -22px; border-radius: 22%; box-shadow: 0 0 0 1px var(--border-strong), 0 16px 36px rgb(0 0 0 / 0.35); }
+.app figcaption { padding-left: 94px; }
 
 /* The map */
 .map { display: grid; grid-template-columns: 1.1fr 1fr; gap: clamp(20px, 4vw, 44px); align-items: center; margin-top: 40px; padding: clamp(18px, 3vw, 32px); border: 1px solid var(--border); border-top: 0; border-radius: var(--radius-lg); background: linear-gradient(var(--accent), var(--accent)) top / 100% 2px no-repeat, linear-gradient(170deg, var(--panel-2), var(--panel) 60%); }
@@ -151,6 +154,8 @@ footer { padding: 44px 0 32px; }
 
 @media (max-width: 900px) {
   .links, .echo { display: none; }
+  .app-icon { left: -12px; }
+  .app figcaption { padding-left: 116px; }
   .split, .map { grid-template-columns: 1fr; }
   .three { grid-template-columns: 1fr 1fr; }
   #mapText { min-height: 0; }
@@ -161,6 +166,8 @@ footer { padding: 44px 0 32px; }
   .transfers .card:nth-child(2) { margin-left: 0; }
   .panes { grid-template-columns: 1fr; }
   .chats { display: none; }
+  .app-icon { position: static; float: left; width: 64px; height: 64px; margin: 16px 16px 0 0; }
+  .app figcaption { padding: 24px 0 0; }
   .nav { gap: 10px; }
 }
 @media (prefers-reduced-motion: no-preference) {
