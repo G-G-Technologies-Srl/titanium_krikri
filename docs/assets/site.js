@@ -11,7 +11,7 @@ $("theme").addEventListener("click", () => {
   try { localStorage.setItem("theme", root.dataset.theme); } catch { /* the choice lasts for this page */ }
 });
 
-// The icon winks when it comes into view, and again under the pointer.
+// The icon winks every five seconds while it is in view, and under the pointer.
 {
   const icon = $("icon"), eye = icon.querySelector("g circle");
   const closed = { scale: "1.3 0.24", easing: "ease-out" };
@@ -20,10 +20,15 @@ $("theme").addEventListener("click", () => {
     eye.animate([{ scale: "1 1", easing: "ease-in" }, { ...closed, offset: 0.3 }, { ...closed, offset: 0.6 }, { scale: "1 1" }], 480);
   };
   icon.addEventListener("pointerenter", wink);
-  new IntersectionObserver(async ([entry]) => {
+  let first, loop;
+  new IntersectionObserver(([entry]) => {
+    clearTimeout(first);
+    clearInterval(loop);
     if (!entry.isIntersecting) return;
-    await wait(1200);
-    wink();
+    first = setTimeout(() => {
+      wink();
+      loop = setInterval(wink, 5000);
+    }, 1200);
   }, { threshold: 0.9 }).observe(icon);
 }
 
