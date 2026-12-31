@@ -19,11 +19,12 @@
 
 <br>
 
-## Un clic, e due in risposta
+## Un cri, e due in risposta
 
-Normandia, giugno 1944. Nel buio i paracadutisti americani hanno con sé un piccolo grillo di metallo: un clic è la
-domanda, due clic sono la risposta, e chi conosce il segnale è un amico. Krikri porta il nome di quella risposta. Al posto
-dei clic c'è un codice da confrontare: se coincide, sapete con chi state parlando.
+Normandia, giugno 1944. Nel buio i paracadutisti americani hanno con sé un piccolo grillo di metallo che fa «cri»:
+uno è la domanda, due sono la risposta, e chi conosce il segnale è un amico. Krikri prende il nome da quei due cri. Oggi il
+segnale è un codice: compare uguale sul vostro computer e su quello dell'altra persona. Leggetevelo a voce: se è lo
+stesso, state scrivendo proprio a lei.
 
 ## Per la vita privata e per il lavoro riservato
 
@@ -71,7 +72,7 @@ Cambiano le persone e le cose da dirsi. La protezione è la stessa, per una foto
 ## Come funziona
 
 - **Si entra con un invito,** che vale una volta sola e poi scade. Non serve un numero di telefono.
-- **Ci si riconosce con un codice,** confrontato di persona o a voce.
+- **Ci si riconosce con un codice,** che compare uguale sui due computer: ve lo leggete di persona o a voce.
 - **Il messaggio arriva anche quando l'altro computer è spento.** Un «nodo di casa» sempre acceso lo riceve e lo consegna
   appena l'altra persona si ricollega. È un computer vostro: partecipa alle conversazioni e può leggerle.
 - **A due o in piccoli gruppi,** con file e reazioni.
