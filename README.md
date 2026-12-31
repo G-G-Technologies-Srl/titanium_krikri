@@ -12,79 +12,87 @@
 
 <p align="center">
   <b>Krikri</b> è l'app per messaggi e condivisione di file riservati.<br>
-  Collega tra loro i computer di chi si scrive: tutto viaggia cifrato,<br>e nessun server conserva le conversazioni di tutti.
+  Tutto passa, cifrato, dal vostro computer a quello di chi lo riceve:<br>nessun server conserva le conversazioni di tutti.
 </p>
 
 <p align="center"><sub>In arrivo per <b>macOS</b> · <b>Windows</b> · <b>Linux</b></sub></p>
 
 <br>
 
-## Dal torneo tra amici al fascicolo riservato
+## Un clic, e due in risposta
 
-Gli usi sono molti e la protezione è una sola: ogni conversazione e ogni file ricevono la stessa, chiunque li scriva.
+Normandia, giugno 1944. Nel buio i paracadutisti americani hanno con sé un piccolo grillo di metallo: un clic è la
+domanda, due clic sono la risposta, e chi conosce il segnale è un amico. Krikri porta il nome di quella risposta. Al posto
+dei clic c'è un codice da confrontare: se coincide, sapete con chi state parlando.
+
+## Per la vita privata e per il lavoro riservato
+
+Cambiano le persone e le cose da dirsi. La protezione è la stessa, per una foto di famiglia come per un contratto.
 
 <table>
   <tr>
     <td width="33%" valign="top">
       <img src="docs/assets/icon-friends.svg" width="40" alt="">
       <h4>Amici e famiglia</h4>
-      <p>Le foto delle vacanze, i documenti di casa, le chiacchiere che restano tra voi.</p>
+      <p>Foto, documenti di casa e confidenze, senza lasciarli su un servizio online.</p>
     </td>
     <td width="33%" valign="top">
       <img src="docs/assets/icon-play.svg" width="40" alt="">
       <h4>Gioco e passioni</h4>
-      <p>La squadra, il torneo, il gruppo di lettura: piccoli gruppi, con file e reazioni.</p>
+      <p>La squadra, il torneo, il gruppo di lettura: ci si organizza in piccoli gruppi, con file e reazioni.</p>
     </td>
     <td width="33%" valign="top">
       <img src="docs/assets/icon-work.svg" width="40" alt="">
       <h4>Professionisti</h4>
-      <p>Avvocati, medici, commercialisti e giornalisti, con i loro clienti, pazienti e fonti.</p>
+      <p>Avvocati, medici, commercialisti e giornalisti scambiano documenti con clienti, pazienti e fonti.</p>
     </td>
   </tr>
   <tr>
     <td width="33%" valign="top">
       <img src="docs/assets/icon-company.svg" width="40" alt="">
       <h4>Aziende</h4>
-      <p>Offerte, contratti, progetti e trattative, tra chi li prepara e chi li decide.</p>
+      <p>Offerte, contratti e trattative restano tra chi li prepara e chi li decide.</p>
     </td>
     <td width="33%" valign="top">
       <img src="docs/assets/icon-institution.svg" width="40" alt="">
       <h4>Istituzioni ed enti</h4>
-      <p>Comunicazioni riservate tra uffici, delegazioni e persone con un incarico pubblico.</p>
+      <p>Uffici, delegazioni e persone con un incarico pubblico hanno un canale riservato, che può appoggiarsi a un computer in sede.</p>
     </td>
     <td width="33%" valign="top">
       <img src="docs/assets/icon-study.svg" width="40" alt="">
       <h4>Istituti e ricerca</h4>
-      <p>Bozze, dati e valutazioni tra docenti, ricercatori e commissioni, prima della pubblicazione.</p>
+      <p>Docenti, ricercatori e commissioni si passano bozze, dati e valutazioni prima della pubblicazione.</p>
     </td>
   </tr>
 </table>
 
 ## Come funziona
 
-- **Si entra con un invito.** Vale una volta sola. Poi le due persone confrontano un codice, per riconoscersi.
-- **I messaggi arrivano anche a chi è spento.** Un «nodo di casa» sempre acceso li riceve e li consegna quando l'altra
-  persona si ricollega. È un computer vostro: fa parte delle conversazioni e può leggerle.
+- **Si entra con un invito,** che vale una volta sola e poi scade. Non serve un numero di telefono.
+- **Ci si riconosce con un codice,** confrontato di persona o a voce.
+- **Il messaggio arriva anche quando l'altro computer è spento.** Un «nodo di casa» sempre acceso lo riceve e lo consegna
+  appena l'altra persona si ricollega. È un computer vostro: partecipa alle conversazioni e può leggerle.
 - **A due o in piccoli gruppi,** con file e reazioni.
 
 ## Condivisione di file
 
 - **Una chiave per ogni file,** che viaggia dentro il messaggio cifrato.
 - **File di qualunque tipo,** fino a 100 MB.
-- **Un invio interrotto riprende** da dove si era fermato.
+- **Se l'invio si interrompe, riprende** da dove si era fermato.
 - **Nessun archivio online in mezzo:** il file passa da chi lo manda a chi lo riceve, o aspetta nel vostro nodo di casa.
 
 ## Che cosa protegge, e fin dove
 
 | Funzione | Che cosa fa | Il limite |
 |---|---|---|
-| **Cancella per tutti** | ogni copia aggiornata dell'app toglie il testo quando si collega | non raggiunge le foto dello schermo, le copie di riserva, i file già salvati altrove e le app modificate |
-| **Messaggi a scadenza** | il testo si toglie da solo quando passa l'ora | chi l'ha letto può averlo copiato |
+| **Cancella per tutti** | ogni copia aggiornata dell'app toglie il testo appena si collega | non raggiunge le foto dello schermo, le copie di riserva, i file già salvati altrove e le app modificate |
+| **Messaggi a scadenza** | decidete voi la durata, da un'ora a un anno; poi il testo si toglie da solo | chi lo ha letto può averlo copiato prima |
 | **Nascondi il mio IP** | i contatti non vedono il vostro indirizzo | lo vede il relay, il server che inoltra i dati: sa con chi parlate e quando, mai che cosa scrivete |
-| **Una seconda identità** | i contatti non vedono chiavi né indirizzo in comune con la prima | orari e modo di scrivere possono farla riconoscere |
+| **Una seconda identità** | i contatti non vedono chiavi né indirizzo in comune con la prima | gli orari e il modo di scrivere possono far capire che siete la stessa persona |
 
-**Computer quantistici.** I contenuti sono cifrati con chiavi da 256 bit. L'obiettivo è uno scambio di chiavi ibrido, che
-unisce la crittografia di oggi a quella post-quantistica.
+**Crittografia post-quantistica.** Le connessioni tra i computer usano uno scambio di chiavi ibrido, che unisce la
+crittografia di oggi (P-384) a quella post-quantistica (ML-KEM-1024). I contenuti sono cifrati con chiavi da 256 bit. Per
+gli inviti, le chiavi delle conversazioni e le firme il passaggio è previsto.
 
 ## Questo repository
 
