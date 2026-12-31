@@ -84,28 +84,44 @@ $("theme").addEventListener("click", () => {
 
 // The signal: one chirp, and two in reply. The first time it comes into view it is played without sound.
 {
-  let audio;
+  let audio, rasp, night;
 
-  // "Cri": the snap of the metal, then a trill that rises like the call of a cricket.
+  function noise(fade) {
+    const buffer = audio.createBuffer(1, audio.sampleRate / 2, audio.sampleRate), data = buffer.getChannelData(0);
+    for (let i = 0; i < data.length; i++) data[i] = (Math.random() * 2 - 1) * Math.exp(-fade * i / data.length);
+    return buffer;
+  }
+
+  // "Cri", as a field cricket sings it: four short strokes of the wings, each louder than the one
+  // before and falling a little in pitch, almost pure, with a trace of rasp and of open air.
   function chirp(at) {
-    const tone = audio.createOscillator(), bright = audio.createOscillator(), soft = audio.createGain(), gain = audio.createGain();
-    for (const [voice, ratio] of [[tone, 1], [bright, 2]]) {
-      voice.frequency.setValueAtTime(3300 * ratio, at);
-      voice.frequency.exponentialRampToValueAtTime(4300 * ratio, at + 0.14);
-      voice.start(at);
-      voice.stop(at + 0.17);
+    const pitch = 4800, strokes = 4, period = 0.036, length = 0.024;
+    const tone = audio.createOscillator(), body = audio.createGain(), wings = audio.createBiquadFilter();
+    const hiss = audio.createBufferSource(), song = audio.createGain(), air = audio.createConvolver(), far = audio.createGain();
+    for (let stroke = 0; stroke < strokes; stroke++) {
+      const start = at + stroke * period, loud = 0.5 * (0.35 + 0.65 * (stroke + 1) / strokes);
+      tone.frequency.setValueAtTime(pitch * 1.03, start);
+      tone.frequency.linearRampToValueAtTime(pitch * 0.96, start + length);
+      song.gain.setValueAtTime(0, start);
+      song.gain.linearRampToValueAtTime(loud, start + length * 0.35);
+      song.gain.linearRampToValueAtTime(loud * 0.8, start + length * 0.65);
+      song.gain.linearRampToValueAtTime(0, start + length);
     }
-    soft.gain.value = 0.25;
-    gain.gain.setValueAtTime(0, at);
-    for (let pulse = 0; pulse < 6; pulse++) {
-      const start = at + pulse * 0.025;
-      gain.gain.linearRampToValueAtTime(pulse ? 0.3 : 0.45, start + 0.003);
-      gain.gain.linearRampToValueAtTime(0.02, start + 0.021);
+    body.gain.value = 0.8;
+    hiss.buffer = rasp;
+    wings.type = "bandpass";
+    wings.frequency.value = pitch;
+    wings.Q.value = 5;
+    air.buffer = night;
+    far.gain.value = 0.35;
+    tone.connect(body).connect(song);
+    hiss.connect(wings).connect(song);
+    song.connect(audio.destination);
+    song.connect(air).connect(far).connect(audio.destination);
+    for (const source of [tone, hiss]) {
+      source.start(at);
+      source.stop(at + strokes * period);
     }
-    gain.gain.linearRampToValueAtTime(0, at + 0.16);
-    tone.connect(gain);
-    bright.connect(soft).connect(gain);
-    gain.connect(audio.destination);
   }
 
   const marks = $("signal").children, words = $("code").children;
@@ -133,7 +149,11 @@ $("theme").addEventListener("click", () => {
     try {
       // On an iPhone in silent mode the button would seem broken: who presses it wants to hear.
       if (navigator.audioSession) navigator.audioSession.type = "playback";
-      audio ??= new AudioContext();
+      if (!audio) {
+        audio = new AudioContext();
+        rasp = noise(0);
+        night = noise(7);
+      }
       await audio.resume();
       for (const at of [0, 0.75, 1]) chirp(audio.currentTime + 0.05 + at);
       await signal();
