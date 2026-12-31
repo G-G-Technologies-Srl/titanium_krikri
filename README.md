@@ -22,9 +22,10 @@
 ## Un cri, e due in risposta
 
 Normandia, giugno 1944. Nel buio i paracadutisti americani hanno con sé un piccolo grillo di metallo che fa «cri»:
-uno è la domanda, due sono la risposta, e chi conosce il segnale è un amico. Krikri prende il nome da quei due cri. Oggi il
-segnale è un codice: compare uguale sul vostro computer e su quello dell'altra persona. Leggetevelo a voce: se è lo
-stesso, state scrivendo proprio a lei.
+uno è la domanda, due sono la risposta, e chi conosce il segnale è un amico. Da quei due cri viene il nome Krikri.
+
+Oggi il segnale è un codice. Qualcuno potrebbe fingersi un vostro amico: per scoprirlo, l'app mostra un codice a voi e uno
+a lui. Telefonatevi e leggeteli: se sono uguali, è davvero il vostro amico. Se sono diversi, non fidatevi.
 
 ## Per la vita privata e per il lavoro riservato
 
@@ -72,7 +73,8 @@ Cambiano le persone e le cose da dirsi. La protezione è la stessa, per una foto
 ## Come funziona
 
 - **Si entra con un invito,** che vale una volta sola e poi scade. Non serve un numero di telefono.
-- **Ci si riconosce con un codice,** che compare uguale sui due computer: ve lo leggete di persona o a voce.
+- **Un codice dice se è davvero lui.** L'app ne mostra uno a voi e uno al vostro contatto: se sono uguali, nessuno si sta
+  spacciando per lui.
 - **Il messaggio arriva anche quando l'altro computer è spento.** Un «nodo di casa» sempre acceso lo riceve e lo consegna
   appena l'altra persona si ricollega. È un computer vostro: partecipa alle conversazioni e può leggerle.
 - **A due o in piccoli gruppi,** con file e reazioni.
