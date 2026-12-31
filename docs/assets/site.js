@@ -11,6 +11,22 @@ $("theme").addEventListener("click", () => {
   try { localStorage.setItem("theme", root.dataset.theme); } catch { /* the choice lasts for this page */ }
 });
 
+// The icon winks when it comes into view, and again under the pointer.
+{
+  const icon = $("icon"), eye = icon.querySelector("g circle");
+  const closed = { scale: "1.3 0.24", easing: "ease-out" };
+  const wink = () => {
+    if (still.matches || eye.getAnimations().length) return;
+    eye.animate([{ scale: "1 1", easing: "ease-in" }, { ...closed, offset: 0.3 }, { ...closed, offset: 0.6 }, { scale: "1 1" }], 480);
+  };
+  icon.addEventListener("pointerenter", wink);
+  new IntersectionObserver(async ([entry]) => {
+    if (!entry.isIntersecting) return;
+    await wait(1200);
+    wink();
+  }, { threshold: 0.9 }).observe(icon);
+}
+
 // The map: a message goes straight to Marco, or waits in the home node until he is back.
 {
   const map = $("map"), dot = $("dot"), send = $("send"), power = $("power");

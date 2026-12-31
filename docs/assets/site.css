@@ -86,7 +86,8 @@ h1 em { font-style: normal; background: var(--gradient); -webkit-background-clip
 .write i { display: grid; place-items: center; width: 28px; height: 28px; border-radius: 50%; background: var(--accent); color: var(--on-accent); font-weight: 700; }
 figcaption { margin-top: 14px; }
 .app { position: relative; }
-.app-icon { position: absolute; left: -34px; bottom: -22px; border-radius: 22%; box-shadow: 0 0 0 1px var(--border-strong), 0 16px 36px rgb(0 0 0 / 0.35); }
+.app-icon { position: absolute; left: -34px; bottom: -22px; width: 112px; height: 112px; border-radius: 22%; box-shadow: 0 0 0 1px var(--border-strong), 0 16px 36px rgb(0 0 0 / 0.35); }
+.app-icon circle { transform-box: fill-box; transform-origin: center; }
 .app figcaption { padding-left: 94px; }
 
 /* The map */
