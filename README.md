@@ -12,7 +12,7 @@
 
 <p align="center">
   <b>Krikri</b> è l'app per scriversi e mandarsi file in privato.<br>
-  Tutto viaggia cifrato, cioè illeggibile per chi non fa parte della conversazione,<br>e resta sui vostri computer: non c'è un server centrale che ne tiene una copia.
+  Tutto viaggia cifrato, cioè illeggibile per chi non fa parte della conversazione,<br>e resta sui computer di chi ne fa parte: non c'è un server centrale che ne tiene una copia.
 </p>
 
 <p align="center"><sub>In arrivo per <b>macOS</b> · <b>Windows</b> · <b>Linux</b></sub></p>
@@ -24,9 +24,9 @@
 Normandia, giugno 1944. Nel buio i paracadutisti americani hanno con sé un piccolo grillo di metallo che fa «cri»:
 uno è la domanda, due sono la risposta, e chi conosce il segnale è un amico. Da quei due cri viene il nome Krikri.
 
-Oggi il segnale è un codice. Qualcuno potrebbe fingersi un vostro amico: per scoprirlo, l'app mostra un codice a voi e uno
-a lui. Confrontateli di persona o al telefono, dove riconoscete la sua voce: se sono uguali, è davvero il vostro amico. Se
-sono diversi, non fidatevi.
+Oggi il segnale è un codice. Qualcuno potrebbe fingersi un tuo amico: per scoprirlo, l'app mostra un codice a te e uno
+a lui. Confrontateli di persona o al telefono, dove riconosci la sua voce: se sono uguali, è davvero il tuo amico. Se
+sono diversi, non fidarti.
 
 ## Per la vita privata e per il lavoro riservato
 
@@ -73,13 +73,13 @@ Cambiano le persone e le cose da dirsi. La protezione è la stessa, per una foto
 
 ## Come funziona
 
-- **Si entra con un invito.** Per parlare con qualcuno gliene mandate uno, nel modo che preferite: non serve il suo numero di
+- **Si entra con un invito.** Per parlare con qualcuno gliene mandi uno, nel modo che preferisci: non serve il suo numero di
   telefono. Funziona una volta sola.
-- **Un codice conferma con chi state parlando.** L'app ne mostra uno a voi e uno al vostro contatto. Confrontateli di persona
+- **Un codice conferma con chi stai parlando.** L'app ne mostra uno a te e uno al tuo contatto. Confrontateli di persona
   o al telefono: se sono uguali, nessuno si sta spacciando per l'altro.
-- **Con un «nodo di casa» il messaggio arriva anche a chi ha il computer spento.** È un altro computer, vostro o dell'altra
+- **Con un «nodo di casa» il messaggio arriva anche a chi ha il computer spento.** È un altro computer, tuo o dell'altra
   persona, sempre acceso: tiene da parte i messaggi e li consegna appena il destinatario si ricollega. Chi lo usa potrebbe
-  leggerli, quindi va tenuto in un posto di cui vi fidate.
+  leggerli, quindi va tenuto in un posto di cui ti fidi.
 - **A due o in piccoli gruppi,** con file e reazioni.
 
 ## Condivisione di file
@@ -95,10 +95,10 @@ Un brevetto, una cartella giuridica, un progetto, una radiografia: il file va da
 
 | Funzione | Che cosa fa | Il limite |
 |---|---|---|
-| **Cancella per tutti** | se cancellate un vostro messaggio, sparisce anche dai computer degli altri, appena si collegano | restano le foto dello schermo, le copie di riserva e i file già salvati altrove; chi usa un'app vecchia o modificata può conservare il messaggio |
-| **Messaggi a scadenza** | decidete voi quanto dura un messaggio, da un'ora a un anno; poi sparisce da solo, dal vostro computer e da quelli degli altri | chi lo ha letto può averlo copiato o fotografato prima, e chi usa un'app modificata può conservarlo |
-| **Nascondi il mio IP** | i contatti non vedono il vostro indirizzo IP, che può far capire da dove vi collegate | lo vede il relay, il server che a volte fa da tramite tra due computer: sa anche con chi parlate e quando, ma non che cosa scrivete; se aprite un link mandato da un contatto, il sito vede il vostro indirizzo |
-| **Una seconda identità** | due profili separati, per esempio uno per il lavoro e uno per la vita privata: per i contatti sono due persone diverse | gli orari e il modo di scrivere possono far capire che siete voi; il relay e il fornitore di internet possono collegare i due profili |
+| **Cancella per tutti** | se cancelli un tuo messaggio, sparisce anche dai computer degli altri, appena si collegano | restano le foto dello schermo, le copie di riserva e i file già salvati altrove; chi usa un'app vecchia o modificata può conservare il messaggio |
+| **Messaggi a scadenza** | decidi tu quanto dura un messaggio, da un'ora a un anno; poi sparisce da solo, dal tuo computer e da quelli degli altri | chi lo ha letto può averlo copiato o fotografato prima, e chi usa un'app modificata può conservarlo |
+| **Nascondi il mio IP** | i contatti non vedono il tuo indirizzo IP, che può far capire da dove ti colleghi | lo vede il relay, il server che a volte fa da tramite tra due computer: sa anche con chi parli e quando, ma non che cosa scrivi; se apri un link mandato da un contatto, il sito vede il tuo indirizzo |
+| **Una seconda identità** | due profili separati, per esempio uno per il lavoro e uno per la vita privata: per i contatti sono due persone diverse | gli orari e il modo di scrivere possono far capire che sei tu; il relay e il fornitore di internet possono collegare i due profili |
 
 **Pensata anche per i computer di domani.** Un giorno potrebbero esistere computer, detti quantistici, capaci di aprire dati
 cifrati con i metodi di oggi. Per questo ciò che viaggia da un computer all'altro è chiuso con due serrature: quella usata
