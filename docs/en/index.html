@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Krikri, messages from person to person</title>
+<meta name="description" content="Krikri is a messaging app in development: it connects the computers of the people who write to each other, with no server that keeps everyone&#x27;s conversations.">
+<meta name="author" content="G&amp;G Technologies S.r.l.">
+<meta name="theme-color" content="#0d1220" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f6f8fc" media="(prefers-color-scheme: light)">
+<link rel="canonical" href="https://ggtechnologies.sm/titanium_krikri/en/">
+<link rel="alternate" hreflang="it" href="https://ggtechnologies.sm/titanium_krikri/">
+<link rel="alternate" hreflang="en" href="https://ggtechnologies.sm/titanium_krikri/en/">
+<link rel="alternate" hreflang="x-default" href="https://ggtechnologies.sm/titanium_krikri/en/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Krikri">
+<meta property="og:locale" content="en_GB">
+<meta property="og:title" content="Krikri, messages from person to person">
+<meta property="og:description" content="Krikri is a messaging app in development: it connects the computers of the people who write to each other, with no server that keeps everyone&#x27;s conversations.">
+<meta property="og:url" content="https://ggtechnologies.sm/titanium_krikri/en/">
+<meta property="og:image" content="https://ggtechnologies.sm/titanium_krikri/assets/card-en.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
+<link rel="icon" href="../assets/icon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../assets/tokens.css">
+<link rel="stylesheet" href="../assets/site.css">
+<script src="../assets/theme.js"></script>
+<script src="../assets/site.js" defer></script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="mark" viewBox="0 0 100 100"><path class="stem" d="M25 15.2V84.8"/><path class="arc" d="M36 50A36 36 0 0 1 62.68 15.23"/><path class="arc" d="M36 50A36 36 0 0 0 62.68 84.77"/><circle class="led" cx="72" cy="50" r="9"/></symbol>
+</svg>
+<a class="skip" href="#content">Skip to content</a>
+
+<header class="top">
+  <nav class="wrap nav" aria-label="Main navigation">
+    <a class="brand" href="#content"><svg class="mark" aria-hidden="true"><use href="#mark"/></svg><span>Krikri<small>G&amp;G Technologies</small></span></a>
+    <div class="links">
+      <a href="#how">How it works</a>
+      <a href="#limits">What it protects</a>
+      <a href="#status">Where we are</a>
+    </div>
+    <div class="lang" role="group" aria-label="Language"><span aria-current="true">en</span><a href=".././" hreflang="it" lang="it" aria-label="Italiano">it</a></div>
+    <button class="round" id="theme" type="button" aria-label="Light or dark theme"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 3.5a8.5 8.5 0 0 1 0 17Z" fill="currentColor"/></svg></button>
+  </nav>
+</header>
+
+<main id="content">
+<section class="hero">
+  <svg class="mark echo" aria-hidden="true"><use href="#mark"/></svg>
+  <div class="wrap split">
+    <div>
+      <p class="kicker">Messages from person to person</p>
+      <h1>Your conversations stay <em>between you</em>.</h1>
+      <p class="lead">Krikri is a messaging app that connects the computers of the people who write to each other. Messages travel encrypted, and conversations live on the computers of those who take part: no server keeps everyone&#x27;s.</p>
+      <p class="actions"><a class="btn" href="#how">How it works</a><a class="btn ghost" href="#status">Where we are</a></p>
+      <p class="note">In development. The first version will be for macOS, Windows and Linux.</p>
+    </div>
+    <figure>
+      <div class="window" aria-hidden="true">
+        <div class="bar"><i></i><i></i><i></i><b>Krikri</b></div>
+        <div class="panes">
+          <div class="chats"><p>Conversations</p>
+            <span class="on">Marco</span><span>Trip to Lisbon<i class="unread">3</i></span><span>Riva studio</span></div>
+          <div class="talk">
+            <p class="who">Marco <span class="pill">✓ verified</span></p>
+            <p class="msg">Did you find the keys to the beach house?<small>18:42</small></p>
+            <p class="msg mine">Yes, I&#x27;m leaving them with my sister. The gate code is 4417.<small>expires in 23 hours · 18:44 · ✓✓ read</small></p>
+            <p class="msg mine gone">message deleted</p>
+            <p class="msg">Great, I&#x27;ll pick them up tomorrow.<small>18:47</small></p>
+            <p class="write">Write to Marco<i>↑</i></p>
+          </div>
+        </div>
+      </div>
+      <figcaption>Illustration: the window of the app is still being designed.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="band" id="how">
+  <div class="wrap">
+    <p class="kicker">How it works</p>
+    <h2>A message finds its way, even when the other person is offline</h2>
+    <p class="lead">With Krikri you will be able to keep one of your own computers on, the home node: it receives messages and delivers them when the other person comes back.</p>
+    <div class="map" id="map" data-direct="Marco is on: the message goes from Anna&#x27;s computer to his." data-waiting="Marco is off: the message waits in the home node." data-delivered="Marco is back: the home node has delivered the message." data-idle="Marco is on. Try sending a message, then turning his computer off." data-idle-off="Marco is off. Try sending him a message." data-off="Turn Marco off" data-on="Turn Marco on">
+      <svg viewBox="0 20 480 280" role="img" aria-label="Anna&#x27;s computer, the home node and Marco&#x27;s computer, connected to each other">
+        <g class="wires"><path id="direct" d="M140 92Q240 30 340 92"/><path id="toHome" d="M100 160Q110 246 174 246"/><path id="fromHome" d="M306 246Q370 246 380 160"/></g>
+        <g class="place"><rect x="16" y="60" width="124" height="84" rx="12"/><path d="M56 160h44"/><text x="78" y="109">Anna</text></g>
+        <g class="place marco"><rect x="340" y="60" width="124" height="84" rx="12"/><path d="M380 160h44"/><text x="402" y="109">Marco</text></g>
+        <g class="place"><path d="M174 224l66-44 66 44v46a10 10 0 0 1-10 10h-112a10 10 0 0 1-10-10Z"/><text x="240" y="252" class="small">Home node</text></g>
+        <circle id="dot" r="10" cx="140" cy="92"/>
+      </svg>
+      <div class="side">
+        <p id="mapText" role="status">Marco is on. Try sending a message, then turning his computer off.</p>
+        <p class="actions"><button class="btn" id="send" type="button">Send a message</button><button class="btn ghost" id="power" type="button">Turn Marco off</button></p>
+        <p class="note">When the two networks do not allow a direct connection, the data travels encrypted through a relay, a server that forwards it.</p>
+      </div>
+    </div>
+    <div class="grid three">
+      <div class="point"><h3>One invite, one person</h3><p>You join a conversation with an invite, which works only once and then expires.</p></div>
+      <div class="point"><h3>A code to compare</h3><p>The two people compare a code, in person or by voice. If it is the same, the conversation is verified.</p></div>
+      <div class="point"><h3>A home node, if you need one</h3><p>It is a computer of yours. It takes part in the conversations and can read them, so keep it somewhere you trust.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="limits">
+  <div class="wrap">
+    <p class="kicker">What it protects</p>
+    <h2>Every protection has a limit, and we write it next to it</h2>
+    <p class="lead">These are the planned features. For each one you can read what it will do and how far it can go.</p>
+    <div class="grid two">
+      <article class="card"><h3>Delete for everyone</h3><p>Every up-to-date copy of the app removes the text when it connects.</p><p class="but"><strong>The limit</strong>Screenshots, backups and modified apps can keep it.</p></article>
+      <article class="card"><h3>Expiring messages</h3><p>The writer chooses how long, from one hour to one year. Then the text removes itself.</p><p class="but"><strong>The limit</strong>Whoever has read it may have copied it.</p></article>
+      <article class="card"><h3>Hide my IP</h3><p>Your contacts do not see the address of your computer.</p><p class="but"><strong>The limit</strong>The relay sees it, and also knows whom you talk to and when, never what you write.</p></article>
+      <article class="card"><h3>A second identity</h3><p>Your contacts see no key and no address in common with the first one.</p><p class="but"><strong>The limit</strong>Your hours and your way of writing can give it away.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="name">
+  <div class="wrap split">
+    <div>
+      <p class="kicker">The name</p>
+      <h2>One click, and two in reply</h2>
+      <p>Krikri is the sound a cricket makes. In June 1944, in Normandy, American paratroopers carried a small metal cricket: in the dark they clicked once, and a friend answered with two clicks.</p>
+      <p>The comparison code of Krikri does the same job: knowing who is on the other side before you talk.</p>
+      <button class="btn" id="play" type="button">Listen to the signal</button>
+    </div>
+    <div class="signal" id="signal" aria-hidden="true"><svg class="mark"><use href="#mark"/></svg><svg class="mark reply"><use href="#mark"/></svg></div>
+  </div>
+</section>
+
+<section id="status">
+  <div class="wrap">
+    <p class="kicker">Where we are</p>
+    <h2>Krikri is at the beginning, and is built in this order</h2>
+    <p class="lead">There is no version to download yet. This page will change together with the app.</p>
+    <ol class="grid three">
+      <li class="card now"><span class="pill">Now</span><h3>The engine and the tests</h3><p>Simulated people who come online, go offline and change network, to test the app before giving it to anyone.</p></li>
+      <li class="card"><span class="pill">Next</span><h3>The first version</h3><p>One-to-one messages, files and small groups, on macOS, Windows and Linux.</p></li>
+      <li class="card"><span class="pill">Later</span><h3>Phones</h3><p>Android and iOS, once the desktop version works well.</p></li>
+    </ol>
+  </div>
+</section>
+</main>
+
+<footer class="band">
+  <div class="wrap foot">
+    <a class="brand gg" href="https://ggtechnologies.sm/en/"><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M50 14A36 36 0 1 0 86 50H66"/><circle cx="50" cy="50" r="9"/></svg><span>G&amp;G Technologies<small>Powering the future</small></span></a>
+    <p>Krikri is an app by G&amp;G Technologies, which designs and builds software in the Republic of San Marino.</p>
+    <p class="contacts"><a href="https://ggtechnologies.sm/en/">The G&amp;G Technologies website</a><a href="mailto:info@ggtechnologies.sm?subject=Krikri">info@ggtechnologies.sm</a></p>
+  </div>
+  <div class="wrap legal"><span>© 2026 G&amp;G Technologies S.r.l. · Via Marino Moretti 23, 47899 Serravalle, Republic of San Marino · C.O.E. SM29141</span><span>This site uses no cookies and no trackers.</span></div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,39 @@
+/* Krikri design tokens: the G&G Technologies system with fuchsia in place of emerald.
+   The site has a copy, written by the brand tools: do not edit it there. */
+:root {
+  color-scheme: light dark;
+
+  --fuchsia: #ff4db2;
+  --fuchsia-light: #ff8fd0;
+  --fuchsia-deep: #c8107c;
+  --fuchsia-ink: #b0086a;
+  --ink: #0d1220;
+  --paper: #f6f8fc;
+
+  --bg: light-dark(#f6f8fc, #0d1220);
+  --bg-soft: light-dark(#eaeef7, #121a2b);
+  --panel: light-dark(#ffffff, #172136);
+  --panel-2: light-dark(#eef2fa, #1e2a43);
+  --border: light-dark(rgb(13 18 32 / 0.1), rgb(255 255 255 / 0.09));
+  --border-strong: light-dark(rgb(13 18 32 / 0.18), rgb(255 255 255 / 0.17));
+  --text: light-dark(#0d1220, #eef1f8);
+  --muted: light-dark(#4a5266, #aab3c9);
+  --faint: light-dark(#5b6377, #8f98ad);
+
+  --accent: light-dark(#c8107c, #ff4db2);
+  --accent-text: light-dark(#b0086a, #ff8fd0);
+  --on-accent: light-dark(#ffffff, #0d1220);
+  --gradient: linear-gradient(100deg,
+      light-dark(#c8107c, #ff8fd0), light-dark(#c8107c, #ff4db2) 45%, light-dark(#a80766, #f0349e));
+  --tint: light-dark(rgb(200 16 124 / 0.08), rgb(255 77 178 / 0.12));
+  --glow: light-dark(rgb(200 16 124 / 0.12), rgb(255 77 178 / 0.2));
+  --led: light-dark(#0d1220, #ffffff);
+
+  --radius: 16px;
+  --radius-lg: 24px;
+  --font: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-display: ui-serif, Georgia, "Times New Roman", Times, serif;
+  --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+:root[data-theme="light"] { color-scheme: light; }
+:root[data-theme="dark"] { color-scheme: dark; }
