@@ -33,10 +33,10 @@ h1 em { font-style: normal; background: var(--gradient); -webkit-background-clip
 .pill { display: inline-block; padding: 3px 11px; border-radius: 999px; font-size: 0.78rem; font-weight: 600; background: var(--tint); color: var(--accent-text); }
 
 /* The mark. The arc is two halves, so that it can be drawn from the middle outwards.
-   <use> copies are reached only by inherited values, hence the custom properties. */
+   <use> copies are reached only by inherited values, hence --led. */
 .mark { fill: none; stroke: var(--accent); stroke-width: 13; stroke-linecap: round; overflow: visible; }
-.arc { stroke-dasharray: 60; animation: var(--draw, none); }
-.led { fill: var(--led); stroke: none; animation: var(--light, none); }
+.arc { stroke-dasharray: 60; }
+.led { fill: var(--led); stroke: none; }
 
 /* Header */
 .skip { position: absolute; left: -999px; z-index: 20; padding: 12px 20px; background: var(--panel); }
@@ -136,12 +136,16 @@ details p { padding: 0 0 20px; color: var(--muted); max-width: 62ch; }
 .name { background: var(--fuchsia-deep); color: #fff; }
 .name .kicker { color: #fff; }
 .name .kicker::before { background: #fff; }
-.name p + p { margin-top: 14px; }
+.name h2 { font-size: clamp(2.2rem, 5vw, 3.4rem); }
+.name .lead { color: #fff; }
 .name .btn { margin-top: 28px; background: #fff; color: var(--fuchsia-ink); }
 .name :focus-visible { outline-color: #fff; }
 .signal { display: flex; justify-content: center; align-items: center; gap: 6%; }
 .signal .mark { --led: #fff; width: 44%; aspect-ratio: 1; height: auto; stroke: #fff; }
 .signal .reply { transform: scaleX(-1); }
+.code article { padding: 24px; border: 1px solid rgb(255 255 255 / 0.4); border-radius: var(--radius); }
+.code article:last-child { background: #fff; color: var(--fuchsia-ink); }
+.sound { margin-bottom: 14px; font: 600 clamp(2.2rem, 4vw, 3rem)/1 var(--font-display); }
 
 /* Footer */
 footer { padding: 44px 0 32px; }
@@ -155,8 +159,13 @@ footer { padding: 44px 0 32px; }
 
 @media (max-width: 900px) {
   .links, .echo { display: none; }
-  .app-icon { left: -12px; }
-  .app figcaption { padding-left: 116px; }
+  /* On top of the page: below the window nobody would see it wink. */
+  .hero .wrap { padding-top: 120px; }
+  .app { position: static; }
+  .app-icon { left: 24px; top: 0; width: 96px; height: 96px; }
+  .app figcaption { padding: 0; }
+  /* Above the text, so that the two marks are in view when the button is pressed. */
+  .signal { order: -1; justify-content: start; max-width: 260px; }
   .split, .map { grid-template-columns: 1fr; }
   .three { grid-template-columns: 1fr 1fr; }
   #mapText { min-height: 0; }
@@ -167,12 +176,12 @@ footer { padding: 44px 0 32px; }
   .transfers .card:nth-child(2) { margin-left: 0; }
   .panes { grid-template-columns: 1fr; }
   .chats { display: none; }
-  .app-icon { position: static; float: left; width: 64px; height: 64px; margin: 16px 16px 0 0; }
-  .app figcaption { padding: 24px 0 0; }
+  .app-icon { left: 18px; }
   .nav { gap: 10px; }
 }
 @media (prefers-reduced-motion: no-preference) {
-  .top .brand { --draw: draw 0.8s 0.5s ease-out both; --light: light 0.5s ease-out both; }
+  .top .arc { animation: draw 0.8s 0.5s ease-out both; }
+  .top .led { animation: light 0.5s ease-out both; }
   @keyframes draw { from { stroke-dashoffset: 60; } }
   @keyframes light { from { opacity: 0; } }
 }

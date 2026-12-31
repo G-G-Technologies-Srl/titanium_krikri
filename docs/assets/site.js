@@ -82,40 +82,61 @@ $("theme").addEventListener("click", () => {
   }));
 }
 
-// The signal: one chirp, and two in reply.
+// The signal: one chirp, and two in reply. The first time it comes into view it is played without sound.
 {
   let audio;
 
+  // "Cri": the snap of the metal, then a trill that rises like the call of a cricket.
   function chirp(at) {
-    for (let pulse = 0; pulse < 4; pulse++) {
-      const start = at + pulse * 0.028, tone = audio.createOscillator(), gain = audio.createGain();
-      tone.frequency.value = 4300;
-      gain.gain.setValueAtTime(0, start);
-      gain.gain.linearRampToValueAtTime(0.12, start + 0.005);
-      gain.gain.linearRampToValueAtTime(0, start + 0.02);
-      tone.connect(gain).connect(audio.destination);
-      tone.start(start);
-      tone.stop(start + 0.025);
+    const tone = audio.createOscillator(), bright = audio.createOscillator(), soft = audio.createGain(), gain = audio.createGain();
+    for (const [voice, ratio] of [[tone, 1], [bright, 2]]) {
+      voice.frequency.setValueAtTime(3300 * ratio, at);
+      voice.frequency.exponentialRampToValueAtTime(4300 * ratio, at + 0.14);
+      voice.start(at);
+      voice.stop(at + 0.17);
     }
+    soft.gain.value = 0.25;
+    gain.gain.setValueAtTime(0, at);
+    for (let pulse = 0; pulse < 6; pulse++) {
+      const start = at + pulse * 0.025;
+      gain.gain.linearRampToValueAtTime(pulse ? 0.3 : 0.45, start + 0.003);
+      gain.gain.linearRampToValueAtTime(0.02, start + 0.021);
+    }
+    gain.gain.linearRampToValueAtTime(0, at + 0.16);
+    tone.connect(gain);
+    bright.connect(soft).connect(gain);
+    gain.connect(audio.destination);
   }
 
-  const [call, reply] = $("signal").children;
-  const flash = (mark) => {
-    if (!still.matches) mark.animate([{ opacity: 1, scale: 1.08 }, {}], { duration: 260, easing: "ease-out" });
+  const marks = $("signal").children, words = $("code").children;
+  const flash = (n) => {
+    if (still.matches) return;
+    for (const part of [marks[n], words[n]]) part.animate([{ scale: 1 }, { scale: 1.08 }, { scale: 1 }], { duration: 300, easing: "ease-out" });
   };
+  async function signal() {
+    flash(0);
+    await wait(750);
+    flash(1);
+    await wait(250);
+    flash(1);
+    await wait(300);
+  }
+
+  new IntersectionObserver(([entry], observer) => {
+    if (!entry.isIntersecting) return;
+    observer.disconnect();
+    setTimeout(signal, 400);
+  }, { threshold: 0.8 }).observe($("signal"));
 
   $("play").addEventListener("click", async ({ currentTarget: button }) => {
     button.disabled = true;
     try {
+      // On an iPhone in silent mode the button would seem broken: who presses it wants to hear.
+      if (navigator.audioSession) navigator.audioSession.type = "playback";
       audio ??= new AudioContext();
       await audio.resume();
       for (const at of [0, 0.75, 1]) chirp(audio.currentTime + 0.05 + at);
-      flash(call);
-      await wait(750);
-      flash(reply);
-      await wait(250);
-      flash(reply);
-      await wait(300);
+      await signal();
     } finally {
       button.disabled = false;
     }
