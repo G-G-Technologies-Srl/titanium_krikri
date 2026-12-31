@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Krikri, messaggi da persona a persona</title>
-<meta name="description" content="Krikri è un&#x27;app di messaggi in sviluppo: collega tra loro i computer di chi si scrive, senza un server che conservi le conversazioni di tutti.">
+<title>Krikri, messaggi e file riservati da persona a persona</title>
+<meta name="description" content="Messaggi e file riservati tra amici, professionisti e istituzioni: cifrati, da computer a computer, senza un server che conservi le conversazioni.">
 <meta name="author" content="G&amp;G Technologies S.r.l.">
 <meta name="theme-color" content="#0d1220" media="(prefers-color-scheme: dark)">
 <meta name="theme-color" content="#f6f8fc" media="(prefers-color-scheme: light)">
@@ -15,8 +15,8 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Krikri">
 <meta property="og:locale" content="it_IT">
-<meta property="og:title" content="Krikri, messaggi da persona a persona">
-<meta property="og:description" content="Krikri è un&#x27;app di messaggi in sviluppo: collega tra loro i computer di chi si scrive, senza un server che conservi le conversazioni di tutti.">
+<meta property="og:title" content="Krikri, messaggi e file riservati da persona a persona">
+<meta property="og:description" content="Messaggi e file riservati tra amici, professionisti e istituzioni: cifrati, da computer a computer, senza un server che conservi le conversazioni.">
 <meta property="og:url" content="https://ggtechnologies.sm/titanium_krikri/">
 <meta property="og:image" content="https://ggtechnologies.sm/titanium_krikri/assets/card-it.png">
 <meta property="og:image:width" content="1200">
@@ -27,12 +27,20 @@
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <link rel="stylesheet" href="assets/tokens.css">
 <link rel="stylesheet" href="assets/site.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://ggtechnologies.sm/#organization", "name": "G&G Technologies S.r.l.", "url": "https://ggtechnologies.sm/"}, {"@type": "WebSite", "@id": "https://ggtechnologies.sm/titanium_krikri/#website", "name": "Krikri", "url": "https://ggtechnologies.sm/titanium_krikri/", "inLanguage": ["it", "en"], "publisher": {"@id": "https://ggtechnologies.sm/#organization"}}, {"@type": "FAQPage", "@id": "https://ggtechnologies.sm/titanium_krikri/", "url": "https://ggtechnologies.sm/titanium_krikri/", "name": "Krikri, messaggi e file riservati da persona a persona", "inLanguage": "it", "description": "Messaggi e file riservati tra amici, professionisti e istituzioni: cifrati, da computer a computer, senza un server che conservi le conversazioni.", "isPartOf": {"@id": "https://ggtechnologies.sm/titanium_krikri/#website"}, "mainEntity": [{"@type": "Question", "name": "Chi può leggere una conversazione?", "acceptedAnswer": {"@type": "Answer", "text": "Chi vi partecipa, compreso il nodo di casa se lo usate. Il relay inoltra dati cifrati e non può leggerli."}}, {"@type": "Question", "name": "Serve un numero di telefono?", "acceptedAnswer": {"@type": "Answer", "text": "No. L'identità è una chiave creata sul vostro computer, e si entra in una conversazione con un invito."}}, {"@type": "Question", "name": "È adatta al segreto professionale?", "acceptedAnswer": {"@type": "Answer", "text": "È pensata anche per questo: le conversazioni restano sui computer di chi vi partecipa. La conformità alle vostre regole dipende però anche da come proteggete quei computer, e va valutata da voi."}}, {"@type": "Question", "name": "E i computer quantistici?", "acceptedAnswer": {"@type": "Answer", "text": "I contenuti sono cifrati con chiavi da 256 bit, una misura che gli attacchi quantistici conosciuti non rendono praticabile da violare. La parte da rinforzare è lo scambio delle chiavi: l'obiettivo di Krikri è renderlo ibrido, con la crittografia post-quantistica accanto a quella di oggi."}}, {"@type": "Question", "name": "Su quali sistemi arriva?", "acceptedAnswer": {"@type": "Answer", "text": "Prima su macOS, Windows e Linux, poi su Android e iOS. Per informazioni si può scrivere a info@ggtechnologies.sm."}}]}]}</script>
 <script src="assets/theme.js"></script>
 <script src="assets/site.js" defer></script>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <symbol id="mark" viewBox="0 0 100 100"><path class="stem" d="M25 15.2V84.8"/><path class="arc" d="M36 50A36 36 0 0 1 62.68 15.23"/><path class="arc" d="M36 50A36 36 0 0 0 62.68 84.77"/><circle class="led" cx="72" cy="50" r="9"/></symbol>
+  <symbol id="i-file" viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8Zm0 0v5h5"/></symbol>
+  <symbol id="i-friends" viewBox="0 0 24 24"><circle cx="8.5" cy="8.5" r="3.5"/><path d="M2.5 20a6 6 0 0 1 12 0M15.5 5.3a3.5 3.5 0 0 1 0 6.4M18 14.6a6 6 0 0 1 3.5 5.4"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="M7 7h10a5 5 0 0 1 5 5.5c0 3-1 5.5-3 5.5-1.7 0-2.3-2.5-4-2.500H9c-1.7 0-2.3 2.5-4 2.5-2 0-3-2.5-3-5.500A5 5 0 0 1 7 7ZM8 10v3M6.5 11.500h3M16 11.500h.01"/></symbol>
+  <symbol id="i-work" viewBox="0 0 24 24"><path d="M4 8h16a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1ZM8.5 8V5a1 1 0 0 1 1-1h5a1 1 0 0 1 1 1v3M3 13h18"/></symbol>
+  <symbol id="i-company" viewBox="0 0 24 24"><path d="M5 21V4a1 1 0 0 1 1-1h8a1 1 0 0 1 1 1v17M15 10h3a1 1 0 0 1 1 1v10M3 21h18M8.5 7.500h3M8.5 12h3M8.5 16.500h3"/></symbol>
+  <symbol id="i-institution" viewBox="0 0 24 24"><path d="M3 9l9-6 9 6ZM5.5 12v5.500M10 12v5.500M14 12v5.500M18.5 12v5.500M3 21h18"/></symbol>
+  <symbol id="i-study" viewBox="0 0 24 24"><path d="M2 9l10-5 10 5-10 5ZM6 11.500V17c3 2.7 9 2.7 12 0v-5.500M22 9v6"/></symbol>
 </svg>
 <a class="skip" href="#content">Vai al contenuto</a>
 
@@ -40,9 +48,11 @@
   <nav class="wrap nav" aria-label="Navigazione principale">
     <a class="brand" href="#content"><svg class="mark" aria-hidden="true"><use href="#mark"/></svg><span>Krikri<small>G&amp;G Technologies</small></span></a>
     <div class="links">
+      <a href="#uses">Per chi è</a>
       <a href="#how">Come funziona</a>
-      <a href="#limits">Che cosa protegge</a>
-      <a href="#status">A che punto siamo</a>
+      <a href="#files">File</a>
+      <a href="#limits">Sicurezza</a>
+      <a href="#faq">Domande</a>
     </div>
     <div class="lang" role="group" aria-label="Lingua"><span aria-current="true">it</span><a href="en/" hreflang="en" lang="en" aria-label="English">en</a></div>
     <button class="round" id="theme" type="button" aria-label="Tema chiaro o scuro"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 3.5a8.5 8.5 0 0 1 0 17Z" fill="currentColor"/></svg></button>
@@ -54,30 +64,46 @@
   <svg class="mark echo" aria-hidden="true"><use href="#mark"/></svg>
   <div class="wrap split">
     <div>
-      <p class="kicker">Messaggi da persona a persona</p>
+      <p class="kicker">Messaggi e file da persona a persona</p>
       <h1>Le vostre conversazioni restano <em>tra voi</em>.</h1>
-      <p class="lead">Krikri è un&#x27;app di messaggi che collega tra loro i computer di chi si scrive. I messaggi viaggiano cifrati, e le conversazioni stanno sui computer di chi vi partecipa: nessun server conserva quelle di tutti.</p>
-      <p class="actions"><a class="btn" href="#how">Come funziona</a><a class="btn ghost" href="#status">A che punto siamo</a></p>
-      <p class="note">In sviluppo. La prima versione sarà per macOS, Windows e Linux.</p>
+      <p class="lead">Krikri collega tra loro i computer di chi si scrive. Messaggi e file viaggiano cifrati, e nessun server conserva le conversazioni di tutti. Vale per una partita tra amici come per un fascicolo riservato.</p>
+      <p class="actions"><a class="btn" href="#how">Come funziona</a><a class="btn ghost" href="#uses">Per chi è</a></p>
+      <p class="note">In arrivo per macOS, Windows e Linux.</p>
     </div>
     <figure>
       <div class="window" aria-hidden="true">
         <div class="bar"><i></i><i></i><i></i><b>Krikri</b></div>
         <div class="panes">
           <div class="chats"><p>Conversazioni</p>
-            <span class="on">Marco</span><span>Viaggio a Lisbona<i class="unread">3</i></span><span>Studio Riva</span></div>
+            <span class="on">Studio Riva</span><span>Torneo di scacchi<i class="unread">3</i></span><span>Casa al mare</span></div>
           <div class="talk">
-            <p class="who">Marco <span class="pill">✓ verificata</span></p>
-            <p class="msg">Hai trovato le chiavi della casa al mare?<small>18:42</small></p>
-            <p class="msg mine">Sì, le lascio da mia sorella. Il codice del cancello è 4417.<small>scade tra 23 ore · 18:44 · ✓✓ letto</small></p>
+            <p class="who">Studio Riva <span class="pill">✓ verificata</span></p>
+            <p class="msg">Ecco la bozza del contratto, prima della firma.<span class="file"><svg><use href="#i-file"/></svg><b>Contratto, bozza 3.pdf</b><small>2,4 MB</small></span><small>18:42</small></p>
+            <p class="msg mine">Ricevuta. Il codice dell&#x27;archivio è 4417.<small>scade tra 23 ore · 18:44 · ✓✓ letto</small></p>
             <p class="msg mine gone">messaggio cancellato</p>
-            <p class="msg">Perfetto, passo domani.<small>18:47</small></p>
-            <p class="write">Scrivi a Marco<i>↑</i></p>
+            <p class="msg">Perfetto, ci sentiamo domani.<small>18:47</small></p>
+            <p class="write">Scrivi a Studio Riva<i>↑</i></p>
           </div>
         </div>
       </div>
-      <figcaption>Illustrazione: la finestra dell&#x27;app è ancora in progetto.</figcaption>
+      <figcaption>Illustrazione dell&#x27;app.</figcaption>
     </figure>
+  </div>
+</section>
+
+<section id="uses">
+  <div class="wrap">
+    <p class="kicker">Per chi è</p>
+    <h2>Dal torneo tra amici al fascicolo riservato, la protezione è la stessa</h2>
+    <p class="lead">Krikri non ha una versione leggera e una seria. Ogni conversazione e ogni file ricevono la stessa protezione, chiunque li scriva.</p>
+    <div class="grid three">
+      <article class="card use"><svg class="icon" aria-hidden="true"><use href="#i-friends"/></svg><h3>Amici e famiglia</h3><p>Le foto delle vacanze, i documenti di casa, le chiacchiere che restano tra voi.</p></article>
+      <article class="card use"><svg class="icon" aria-hidden="true"><use href="#i-play"/></svg><h3>Gioco e passioni</h3><p>La squadra, il torneo, il gruppo di lettura: piccoli gruppi, con file e reazioni.</p></article>
+      <article class="card use"><svg class="icon" aria-hidden="true"><use href="#i-work"/></svg><h3>Professionisti</h3><p>Avvocati, medici, commercialisti e giornalisti, con i loro clienti, pazienti e fonti.</p></article>
+      <article class="card use"><svg class="icon" aria-hidden="true"><use href="#i-company"/></svg><h3>Aziende</h3><p>Offerte, contratti, progetti e trattative, tra chi li prepara e chi li decide.</p></article>
+      <article class="card use"><svg class="icon" aria-hidden="true"><use href="#i-institution"/></svg><h3>Istituzioni ed enti</h3><p>Comunicazioni riservate tra uffici, delegazioni e persone con un incarico pubblico.</p></article>
+      <article class="card use"><svg class="icon" aria-hidden="true"><use href="#i-study"/></svg><h3>Istituti e ricerca</h3><p>Bozze, dati e valutazioni tra docenti, ricercatori e commissioni, prima della pubblicazione.</p></article>
+    </div>
   </div>
 </section>
 
@@ -85,7 +111,7 @@
   <div class="wrap">
     <p class="kicker">Come funziona</p>
     <h2>Un messaggio trova la strada, anche se l&#x27;altro è spento</h2>
-    <p class="lead">Con Krikri potrete tenere acceso un vostro computer, il nodo di casa: riceve i messaggi e li consegna quando l&#x27;altra persona si ricollega.</p>
+    <p class="lead">Potete tenere acceso un vostro computer, il nodo di casa: riceve messaggi e file, e li consegna quando l&#x27;altra persona si ricollega. In uno studio o in un ente può stare in sede.</p>
     <div class="map" id="map" data-direct="Marco è acceso: il messaggio arriva dal computer di Anna al suo." data-waiting="Marco è spento: il messaggio aspetta nel nodo di casa." data-delivered="Marco si è ricollegato: il nodo di casa gli ha consegnato il messaggio." data-idle="Marco è acceso. Provate a inviare un messaggio, poi a spegnere il suo computer." data-idle-off="Marco è spento. Provate a inviargli un messaggio." data-off="Spegni Marco" data-on="Riaccendi Marco">
       <svg viewBox="0 20 480 280" role="img" aria-label="Il computer di Anna, il nodo di casa e il computer di Marco, collegati tra loro">
         <g class="wires"><path id="direct" d="M140 92Q240 30 340 92"/><path id="toHome" d="M100 160Q110 246 174 246"/><path id="fromHome" d="M306 246Q370 246 380 160"/></g>
@@ -108,17 +134,34 @@
   </div>
 </section>
 
-<section id="limits">
+<section id="files">
+  <div class="wrap split">
+    <div>
+      <p class="kicker">Condivisione di file</p>
+      <h2>I file seguono la stessa strada dei messaggi</h2>
+      <p class="lead">Un contratto, una radiografia, un album di foto: il file passa da chi lo manda a chi lo riceve, senza fermarsi in un archivio online.</p>
+      <ul class="ticks"><li>Ogni file ha una chiave sua, che viaggia dentro il messaggio cifrato.</li><li>Si condividono file fino a 100 MB, di qualunque tipo.</li><li>Un invio interrotto riprende da dove si era fermato.</li><li>Con il nodo di casa il file arriva anche se nel frattempo avete spento il computer.</li></ul>
+    </div>
+    <div class="transfers" aria-hidden="true">
+      <div class="card"><svg class="icon"><use href="#i-file"/></svg><b>Radiografia ginocchio.zip</b><span>62 MB di 86 MB</span><i style="--done:72%"></i></div>
+      <div class="card"><svg class="icon"><use href="#i-file"/></svg><b>Verbale commissione.pdf</b><span>✓✓ ricevuto</span><i style="--done:100%"></i></div>
+      <div class="card"><svg class="icon"><use href="#i-file"/></svg><b>Foto di Lisbona.zip</b><span>nel nodo di casa</span><i style="--done:50%"></i></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="limits">
   <div class="wrap">
-    <p class="kicker">Che cosa protegge</p>
+    <p class="kicker">Sicurezza e privacy</p>
     <h2>Ogni protezione ha un limite, e lo scriviamo accanto</h2>
-    <p class="lead">Queste sono le funzioni previste. Per ognuna si legge che cosa farà e fin dove potrà arrivare.</p>
+    <p class="lead">Chi tratta informazioni riservate deve sapere su che cosa può contare. Per ogni funzione trovate che cosa fa e fin dove arriva.</p>
     <div class="grid two">
-      <article class="card"><h3>Cancella per tutti</h3><p>Ogni copia aggiornata dell&#x27;app toglie il testo quando si collega.</p><p class="but"><strong>Il limite</strong>Le foto dello schermo, le copie di riserva e le app modificate possono conservarlo.</p></article>
+      <article class="card"><h3>Cancella per tutti</h3><p>Ogni copia aggiornata dell&#x27;app toglie il testo quando si collega. Con il messaggio si chiudono anche i suoi file.</p><p class="but"><strong>Il limite</strong>Le foto dello schermo, le copie di riserva, i file già salvati altrove e le app modificate possono conservarlo.</p></article>
       <article class="card"><h3>Messaggi a scadenza</h3><p>Chi scrive sceglie la durata, da un&#x27;ora a un anno. Poi il testo si toglie da solo.</p><p class="but"><strong>Il limite</strong>Chi l&#x27;ha letto può averlo copiato.</p></article>
       <article class="card"><h3>Nascondi il mio IP</h3><p>I contatti non vedono l&#x27;indirizzo del vostro computer.</p><p class="but"><strong>Il limite</strong>Lo vede il relay, che sa anche con chi parlate e quando, mai che cosa scrivete.</p></article>
-      <article class="card"><h3>Una seconda identità</h3><p>I contatti non vedono chiavi né indirizzo in comune con la prima.</p><p class="but"><strong>Il limite</strong>Gli orari e il modo di scrivere possono farla riconoscere.</p></article>
+      <article class="card"><h3>Una seconda identità</h3><p>Una per il lavoro e una per il resto: i contatti non vedono chiavi né indirizzo in comune.</p><p class="but"><strong>Il limite</strong>Gli orari e il modo di scrivere possono collegarle.</p></article>
     </div>
+    <article class="card quantum"><svg class="mark" aria-hidden="true"><use href="#mark"/></svg><div><span class="pill">Obiettivo</span><h3>Chiavi resistenti ai computer quantistici</h3><p>Chi registra oggi una comunicazione cifrata potrebbe provare ad aprirla domani, con un computer quantistico. Per questo Krikri punta a uno scambio di chiavi ibrido, che unisce la crittografia di oggi a quella post-quantistica.</p></div></article>
   </div>
 </section>
 
@@ -128,23 +171,23 @@
       <p class="kicker">Il nome</p>
       <h2>Un clic, e due in risposta</h2>
       <p>Krikri è il verso del grillo. Nel giugno del 1944, in Normandia, i paracadutisti americani avevano con sé un piccolo grillo di metallo: nel buio facevano un clic, e chi era amico rispondeva con due.</p>
-      <p>Il codice di confronto di Krikri serve alla stessa cosa: sapere chi c&#x27;è dall&#x27;altra parte, prima di parlare.</p>
+      <p>Il codice di confronto di Krikri serve alla stessa cosa: sapere chi c&#x27;è dall&#x27;altra parte, prima di parlare o di mandare un documento.</p>
       <button class="btn" id="play" type="button">Ascoltate il segnale</button>
     </div>
     <div class="signal" id="signal" aria-hidden="true"><svg class="mark"><use href="#mark"/></svg><svg class="mark reply"><use href="#mark"/></svg></div>
   </div>
 </section>
 
-<section id="status">
-  <div class="wrap">
-    <p class="kicker">A che punto siamo</p>
-    <h2>Krikri è all&#x27;inizio, e si costruisce in quest&#x27;ordine</h2>
-    <p class="lead">Oggi non c&#x27;è ancora una versione da scaricare. Questa pagina cambierà insieme all&#x27;app.</p>
-    <ol class="grid three">
-      <li class="card now"><span class="pill">Adesso</span><h3>Il motore e le prove</h3><p>Persone simulate che si accendono, si spengono e cambiano rete, per provare l&#x27;app prima di darla a qualcuno.</p></li>
-      <li class="card"><span class="pill">Poi</span><h3>La prima versione</h3><p>Messaggi a due, file e piccoli gruppi, su macOS, Windows e Linux.</p></li>
-      <li class="card"><span class="pill">Più avanti</span><h3>I telefoni</h3><p>Android e iOS, quando la versione per computer funzionerà bene.</p></li>
-    </ol>
+<section id="faq">
+  <div class="wrap split top-aligned">
+    <div><p class="kicker">Domande</p><h2>Prima di affidarle qualcosa di importante</h2></div>
+    <div class="faq">
+      <details open><summary>Chi può leggere una conversazione?</summary><p>Chi vi partecipa, compreso il nodo di casa se lo usate. Il relay inoltra dati cifrati e non può leggerli.</p></details>
+      <details><summary>Serve un numero di telefono?</summary><p>No. L&#x27;identità è una chiave creata sul vostro computer, e si entra in una conversazione con un invito.</p></details>
+      <details><summary>È adatta al segreto professionale?</summary><p>È pensata anche per questo: le conversazioni restano sui computer di chi vi partecipa. La conformità alle vostre regole dipende però anche da come proteggete quei computer, e va valutata da voi.</p></details>
+      <details><summary>E i computer quantistici?</summary><p>I contenuti sono cifrati con chiavi da 256 bit, una misura che gli attacchi quantistici conosciuti non rendono praticabile da violare. La parte da rinforzare è lo scambio delle chiavi: l&#x27;obiettivo di Krikri è renderlo ibrido, con la crittografia post-quantistica accanto a quella di oggi.</p></details>
+      <details><summary>Su quali sistemi arriva?</summary><p>Prima su macOS, Windows e Linux, poi su Android e iOS. Per informazioni si può scrivere a info@ggtechnologies.sm.</p></details>
+    </div>
   </div>
 </section>
 </main>

@@ -46,7 +46,7 @@ h1 em { font-style: normal; background: var(--gradient); -webkit-background-clip
 .brand { display: flex; align-items: center; gap: 10px; margin-right: auto; font-weight: 800; font-size: 1.12rem; line-height: 1.1; letter-spacing: -0.01em; }
 .brand svg { flex: none; width: 34px; height: 34px; }
 .brand small { display: block; margin-top: 3px; font-size: 0.62rem; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--accent-text); }
-.links { display: flex; gap: 24px; margin-right: 8px; font-size: 0.92rem; font-weight: 500; color: var(--muted); }
+.links { display: flex; gap: 22px; margin-right: 8px; font-size: 0.92rem; font-weight: 500; color: var(--muted); }
 .links a:hover, .contacts a:hover { color: var(--text); }
 .lang { display: flex; border: 1px solid var(--border-strong); border-radius: 999px; overflow: clip; font-size: 0.78rem; font-weight: 600; text-transform: uppercase; color: var(--faint); }
 .lang > * { padding: 9px 12px; line-height: 1.2; }
@@ -75,6 +75,10 @@ h1 em { font-style: normal; background: var(--gradient); -webkit-background-clip
 .who { display: flex; align-items: center; gap: 8px; padding-bottom: 4px; font-weight: 700; }
 .msg { max-width: 84%; padding: 9px 13px; border-radius: 16px 16px 16px 5px; background: var(--panel-2); }
 .msg small { display: block; margin-top: 3px; font-size: 0.74rem; color: var(--faint); }
+.file { display: flex; align-items: center; gap: 8px; margin-top: 8px; padding: 8px 10px; border-radius: 10px; background: var(--panel); }
+.file svg { flex: none; width: 20px; height: 20px; fill: none; stroke: var(--accent); stroke-width: 1.8; stroke-linejoin: round; }
+.file b { flex: 1; font-size: 0.82rem; }
+.file small { margin: 0; }
 .mine { align-self: flex-end; border-radius: 16px 16px 5px 16px; background: var(--fuchsia-deep); color: #fff; }
 .mine small { color: #fff; }
 .gone { background: none; border: 1px solid var(--border-strong); color: var(--faint); font-style: italic; }
@@ -102,7 +106,27 @@ figcaption { margin-top: 14px; }
 .card .pill { margin-bottom: 16px; }
 .card .but { margin-top: 18px; padding-top: 16px; border-top: 1px solid var(--border); }
 .but strong { display: block; font-size: 0.84rem; color: var(--accent-text); }
-.now { border-color: var(--accent); }
+.icon { width: 30px; height: 30px; fill: none; stroke: var(--accent); stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.use .icon { margin-bottom: 14px; }
+.quantum { display: grid; grid-template-columns: 110px 1fr; gap: 32px; align-items: center; margin-top: 20px; border-color: var(--accent); }
+.quantum .mark { width: 110px; height: 110px; }
+
+/* Files */
+.ticks { margin-top: 24px; list-style: none; }
+.ticks li { position: relative; padding: 0 0 12px 24px; color: var(--muted); }
+.ticks li::before { content: ""; position: absolute; left: 0; top: 0.55em; width: 9px; height: 9px; border-radius: 2px; background: var(--gradient); }
+.transfers { display: grid; gap: 16px; }
+.transfers .card { display: grid; grid-template-columns: auto 1fr auto; gap: 14px; align-items: center; padding: 20px 22px; }
+.transfers span { font-size: 0.88rem; color: var(--faint); }
+.transfers i { grid-column: 1 / -1; height: 6px; border-radius: 6px; background: linear-gradient(var(--accent), var(--accent)) 0 / var(--done) 100% no-repeat var(--border); }
+.transfers .card:nth-child(2) { margin-left: 28px; }
+
+/* Questions */
+.top-aligned { grid-template-columns: 1fr 1.5fr; align-items: start; }
+details { border-bottom: 1px solid var(--border-strong); }
+summary { padding: 18px 0; font-size: 1.08rem; font-weight: 700; cursor: pointer; }
+summary::marker { color: var(--accent); }
+details p { padding: 0 0 20px; color: var(--muted); max-width: 62ch; }
 
 /* The name: the one surface of the page that is all fuchsia. */
 .name { background: var(--fuchsia-deep); color: #fff; }
@@ -127,12 +151,14 @@ footer { padding: 44px 0 32px; }
 
 @media (max-width: 900px) {
   .links, .echo { display: none; }
-  .split, .map, .three { grid-template-columns: 1fr; }
+  .split, .map { grid-template-columns: 1fr; }
+  .three { grid-template-columns: 1fr 1fr; }
   #mapText { min-height: 0; }
 }
 @media (max-width: 640px) {
   .wrap { padding: 0 18px; }
-  .two, .foot { grid-template-columns: 1fr; }
+  .two, .three, .foot, .quantum { grid-template-columns: 1fr; }
+  .transfers .card:nth-child(2) { margin-left: 0; }
   .panes { grid-template-columns: 1fr; }
   .chats { display: none; }
   .nav { gap: 10px; }
